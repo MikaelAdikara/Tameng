@@ -15,6 +15,8 @@ Satu laporan bergerak melewati tiga peran yang berbagi satu catatan:
 | Kemkomdigi | Rapor kepatuhan PP TUNAS per platform, jumlah laporan dan urgensi, teguran, matriks jenis kejadian | G |
 | Tentang & Data | Enam langkah T-A-M-E-N-G, zona K-means 38 provinsi (BPS Susenas 2025), angka kunci dan sumbernya | |
 
+Saat pertama dibuka, tur sorotan 12 langkah menjelaskan tiap bagian mengikuti urutan T-A-M-E-N-G; tombol **Panduan** di bilah atas mengulangnya. Tanda (i) di samping angka menjelaskan apa angka itu, cara hitungnya, sumber, dan artinya.
+
 Laporan yang sedang ditelusuri diberi warna oranye yang sama di ketiga peran. Data tersimpan di `localStorage` peramban; tombol **Atur ulang demo** di tab Tentang & Data mengembalikannya ke kondisi awal. Dua jendela yang dibuka bersamaan akan saling sinkron.
 
 ## Menjalankan

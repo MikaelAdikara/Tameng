@@ -3,6 +3,7 @@ import { Check, FileClock, Megaphone, X } from 'lucide-react'
 import { categories, clock, pct, shortCategory } from '../data/model'
 import { useStore } from '../state/store'
 import { ComplianceSeal, PlatformTag, Roll, Step, TraceTag } from '../components/ui'
+import { InfoTip } from '../components/InfoTip'
 import './dash.css'
 
 export function KomdigiView() {
@@ -29,16 +30,26 @@ export function KomdigiView() {
       <section aria-labelledby="rapor-title">
         <div className="section-head">
           <div>
-            <h2 id="rapor-title"><Step letter="G" title="Gaungkan Laporan" />Rapor platform</h2>
+            <h2 id="rapor-title"><Step letter="G" title="Gaungkan Laporan" />Rapor platform<InfoTip label="Cara membaca rapor" rows={[
+              ['Skor kepatuhan', 'Angka di segel, dalam persen. Nilainya ilustrasi; komponen penyusun skor belum ditetapkan di prototipe.'],
+              ['Status', 'Di bawah 50% Kritis, 50–79% Waspada, 80% ke atas Baik (Kamus Data).'],
+              ['Laporan masuk, Urgen', 'Dihitung langsung dari antrean SAPA 129: jumlah laporan hari ini yang menyebut platform tersebut, dan berapa yang Urgen.'],
+              ['Laporan kepatuhan', 'Apakah platform sudah menyerahkan laporan kepatuhan PP TUNAS. Konteks nyata: 6 dari 8 platform prioritas belum menyerahkannya (Bisnis.com/Antara 2026).'],
+              ['Eskalasi pengawas', 'Di prototipe, otomatis Ya untuk platform berstatus Kritis.'],
+            ]} /></h2>
             <p>Skor kepatuhan: di bawah 50% kritis, 50 sampai 79% waspada, 80% ke atas baik.</p>
           </div>
         </div>
         <p className="rapor-volume">
           <span><b><Roll value={reports.length} /></b> laporan keluarga hari ini</span>
           <span><b className="t-urgent"><Roll value={urgent} /></b> Urgen</span>
-          <span><b><Roll value={other} /></b> Waspada dan Rendah</span>
+          <span><b><Roll value={other} /></b> Waspada dan Rendah<InfoTip label="Volume laporan" rows={[
+            ['Cara hitung', <>{reports.length} laporan = {urgent} Urgen + {other} Waspada dan Rendah, dari semua platform.</>],
+            ['Satuan', 'Laporan dari keluarga, bukan jumlah anak atau akun.'],
+            ['Sumber', 'Antrean SAPA 129 yang sama (data ilustrasi).'],
+          ]} /></span>
         </p>
-        <div className="rapor">
+        <div className="rapor" data-tour="komdigi-rapor">
           {platforms.map((p) => {
             const isTrace = trace?.platform === p.name
             return (
@@ -85,7 +96,11 @@ export function KomdigiView() {
       <section aria-labelledby="matrix-title">
         <div className="section-head">
           <div>
-            <h2 id="matrix-title">Jenis kejadian per platform</h2>
+            <h2 id="matrix-title">Jenis kejadian per platform<InfoTip label="Cara membaca tabel" rows={[
+              ['Sel', 'Jumlah laporan hari ini untuk satu jenis kejadian di satu platform.'],
+              ['Warna', 'Kepekatan relatif terhadap sel terbesar di tabel, bukan ambang tetap.'],
+              ['Artinya', 'Menunjukkan bahaya apa yang paling sering terjadi di tiap platform, sehingga teguran bisa lebih spesifik.'],
+            ]} /></h2>
             <p>Jumlah laporan hari ini. Warna sel makin pekat bila laporannya makin banyak.</p>
           </div>
         </div>

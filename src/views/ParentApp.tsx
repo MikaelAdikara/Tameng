@@ -12,6 +12,8 @@ import { RecordCard } from '../components/RecordCard'
 import { Step, StatusLabel, TraceTag, UrgencyTag } from '../components/ui'
 import { HoloCredential } from '../components/holo/HoloCredential'
 import { launchFlight } from '../components/Flight'
+import { PARENT_HOME } from '../components/Tour'
+import { InfoTip } from '../components/InfoTip'
 import './parent.css'
 
 type Screen = { name: 'home' } | { name: 'reports' } | { name: 'detail'; id: string } | { name: 'new' } | { name: 'done'; id: string }
@@ -25,6 +27,12 @@ export function ParentApp({ onOpenView }: { onOpenView: (v: View) => void }) {
   const scroller = useRef<HTMLDivElement>(null)
 
   useEffect(() => { scroller.current?.scrollTo({ top: 0 }) }, [screen])
+  // The guided tour points at the home screen, so it brings the app back there.
+  useEffect(() => {
+    const on = () => { setScreen({ name: 'home' }); setSheet(null) }
+    addEventListener(PARENT_HOME, on)
+    return () => removeEventListener(PARENT_HOME, on)
+  }, [])
 
   const go = (s: Screen) => setScreen(s)
   const tab = screen.name === 'home' ? 'home' : screen.name === 'new' || screen.name === 'done' ? 'new' : 'reports'
@@ -41,7 +49,7 @@ export function ParentApp({ onOpenView }: { onOpenView: (v: View) => void }) {
 
       <nav className="papp-nav" aria-label="Navigasi aplikasi orang tua">
         <button aria-current={tab === 'home' ? 'page' : undefined} onClick={() => go({ name: 'home' })}><Home aria-hidden="true" />Beranda</button>
-        <button className="papp-nav-report" aria-current={tab === 'new' ? 'page' : undefined} onClick={() => go({ name: 'new' })}><Plus aria-hidden="true" />Laporkan</button>
+        <button className="papp-nav-report" data-tour="report-btn" aria-current={tab === 'new' ? 'page' : undefined} onClick={() => go({ name: 'new' })}><Plus aria-hidden="true" />Laporkan</button>
         <button aria-current={tab === 'reports' ? 'page' : undefined} onClick={() => go({ name: 'reports' })}><History aria-hidden="true" />Riwayat</button>
       </nav>
 
@@ -74,20 +82,32 @@ function HomeScreen({ go, openSapa, askEnd }: { go: (s: Screen) => void; openSap
       </header>
 
       {/* T · Tentukan Akses: the platform receives age, never identity. */}
-      <section className="badge" aria-labelledby="badge-title">
+      <section className="badge" aria-labelledby="badge-title" data-tour="badge">
         <div className="badge-top">
           <h2 id="badge-title"><Step letter="T" title="Tentukan Akses" />Lencana Usia {kid.nickname}</h2>
           <span className="serial badge-serial">LU-{kid.id.replace('-', '')}</span>
         </div>
         <HoloCredential data={badgeData} label={`Lencana Usia ${kid.nickname}: usia terverifikasi ${kid.age} tahun; nama, NIK, dan tanggal lahir tidak dibagikan ke platform`} />
-        <p className="badge-rule"><ShieldAlert aria-hidden="true" /><span><b>Platform berisiko tinggi:</b> {rule.high}.</span></p>
+        <p className="badge-rule"><ShieldAlert aria-hidden="true" /><span><b>Platform berisiko tinggi:</b> {rule.high}.
+          <InfoTip label="Aturan akses menurut usia" rows={[
+            ['Apa ini', 'Keputusan otomatis saat anak membuka platform berisiko tinggi. Yang dipakai hanya usia terverifikasi.'],
+            ['Aturannya', <>Di bawah 13 th: ditolak, diarahkan ke versi anak · 13–15 th: ditolak atau dinonaktifkan · 16–17 th: boleh dengan izin orang tua dan pengaturan aman · 18 th ke atas: boleh.</>],
+            ['Sumber', 'Aturan usulan TAMENG yang mengacu pada PP 17/2025 (PP TUNAS).'],
+            ['Artinya', `Bilqis ${kid.age} tahun, jadi ia diarahkan ke versi anak tanpa platform tahu nama atau NIK-nya.`],
+          ]} /></span></p>
         <p className="badge-hint">Geser atau miringkan kartu. Ketuk untuk melihat sisi belakang.</p>
       </section>
 
       {/* A · Amankan Gawai */}
-      <section aria-labelledby="dev-title">
+      <section aria-labelledby="dev-title" data-tour="devices">
         <div className="phead">
-          <h2 id="dev-title"><Step letter="A" title="Amankan Gawai" />{myDevices.length} perangkat terhubung</h2>
+          <h2 id="dev-title"><Step letter="A" title="Amankan Gawai" />{myDevices.length} perangkat terhubung
+            <InfoTip label="Kenapa gawai bersama ditandai" rows={[
+              ['Aturan', 'Gawai ditandai kuning bila dipakai bersama orang dewasa dan Mode Anak belum aktif.'],
+              ['Data', <>Nasional 2025: <b>77,63%</b> penduduk 5+ mengakses internet dalam 3 bulan terakhir, tetapi hanya <b>70,75%</b> yang memiliki atau menguasai HP. Selisihnya <b>6,88 poin</b>; tertinggi di Lampung (11,92 poin).</>],
+              ['Sumber', 'BPS, Susenas 2025, olahan tim.'],
+              ['Artinya', 'Selisih ini proksi, bukan ukuran langsung: banyak orang online memakai gawai milik orang lain, termasuk anak yang memakai HP orang tua.'],
+            ]} /></h2>
         </div>
         <div className="devices">
           {myDevices.map((d) => {

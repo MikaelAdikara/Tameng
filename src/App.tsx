@@ -1,6 +1,8 @@
-import { useEffect, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import { AnimatePresence, motion, MotionConfig } from 'motion/react'
 import { FlightLayer } from './components/Flight'
+import { startTour, Tour } from './components/Tour'
+import { Compass } from 'lucide-react'
 import { parents, PARENT_ID } from './data/model'
 import { useStore, type View } from './state/store'
 import { ParentApp } from './views/ParentApp'
@@ -37,11 +39,11 @@ export function App() {
     return () => { mq.removeEventListener('change', on); removeEventListener('hashchange', onHash) }
   }, [])
 
-  const open = (v: View) => {
+  const open = useCallback((v: View) => {
     setView(v)
     history.replaceState(null, '', `#${v}`)
     scrollTo({ top: 0 })
-  }
+  }, [])
 
   // On desktop the phone is always on screen, so the work area shows a government role.
   const work = view === 'ortu' ? 'sapa' : view
@@ -58,7 +60,7 @@ export function App() {
             <span className="wordmark-sub">Tanggap Lindungi Generasi Muda</span>
           </span>
         </a>
-        <nav className="roles" role="tablist" aria-label="Peran">
+        <nav className="roles" role="tablist" aria-label="Peran" data-tour="roles">
           {tabs.map((t) => {
             const selected = desktop ? work === t.id : view === t.id
             return (
@@ -74,11 +76,14 @@ export function App() {
             )
           })}
         </nav>
+        <button className="btn btn-sm btn-ghost tour-btn" onClick={startTour} data-tour="tour-btn" aria-label="Panduan: ulangi tur">
+          <Compass aria-hidden="true" /><span className="tour-btn-label">Panduan</span>
+        </button>
         <span className="stamp" title="Konsep usulan. Semua data operasional adalah ilustrasi."><span className="role-label-long">Prototipe · </span>ilustrasi</span>
       </header>
 
       <main className="stage" data-view={view}>
-        <div className="device-col">
+        <div className="device-col" data-tour="phone">
           <div className="device-caption">
             <span className="lbl">Aplikasi orang tua</span>
             <span className="muted" style={{ fontSize: 13 }}>{parent.name} · {parent.province}</span>
@@ -106,6 +111,7 @@ export function App() {
         </div>
       </main>
       <FlightLayer />
+      <Tour open={open} />
     </div>
     </MotionConfig>
   )

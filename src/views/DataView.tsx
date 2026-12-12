@@ -1,6 +1,7 @@
 import { RotateCcw } from 'lucide-react'
 import { keyStats, zones } from '../data/model'
 import { useStore } from '../state/store'
+import { InfoTip } from '../components/InfoTip'
 import './dash.css'
 
 const steps = [
@@ -57,10 +58,22 @@ export function DataView() {
       </section>
 
       <section aria-labelledby="zone-title">
-        <div className="section-head">
+        <div className="section-head" data-tour="data-zones">
           <div>
-            <h2 id="zone-title">Prioritas modul per zona</h2>
-            <p>K-means 38 provinsi pada akses internet, selisih akses internet dengan kepemilikan HP, dan porsi pengguna internet usia 5–18 tahun. Sumber: BPS Susenas 2025, olahan tim. Moran's I = 0,66 (p &lt; 0,001).</p>
+            <h2 id="zone-title">Prioritas modul per zona<InfoTip label="Metode K-means" rows={[
+              ['Variabel', <>(1) % penduduk 5+ yang mengakses internet dalam 3 bulan terakhir; (2) porsi pengguna internet berusia 5–18 tahun; (3) selisih akses internet dengan kepemilikan HP, dalam poin persen.</>],
+              ['Prosedur', 'Ketiga variabel distandardisasi (z-score), lalu K-means dengan 50 inisialisasi. Variabel kepemilikan HP dan selisih kota–desa tidak dimasukkan karena berkorelasi sangat tinggi dengan akses internet.'],
+              ['Memilih k', <>Silhouette k=2: 0,591 · k=3: 0,363 · <b>k=4: 0,326</b> · k=5: 0,307. k=2 hanya memisahkan dua provinsi pencilan (Papua Tengah, Papua Pegunungan), jadi dipakai k=4 yang tetap memisahkan keduanya sekaligus membedakan tiga pola lain.</>],
+              ['Catatan', 'Silhouette 0,33 berarti struktur klaster lemah sampai sedang. Zona dipakai sebagai panduan prioritas, bukan batas tegas.'],
+              ['Sumber', 'BPS, Susenas 2025 (tabel provinsi), olahan tim.'],
+            ]} /></h2>
+            <p>K-means 38 provinsi pada akses internet, selisih akses internet dengan kepemilikan HP, dan porsi pengguna internet usia 5–18 tahun. Sumber: BPS Susenas 2025, olahan tim. Moran's I = 0,66 (p &lt; 0,001).<InfoTip label="Moran's I" rows={[
+              ['Apa ini', 'Ukuran autokorelasi spasial: apakah provinsi yang bertetangga punya nilai yang mirip.'],
+              ['Yang diuji', 'Selisih akses internet dengan kepemilikan HP; tetangga ditentukan dengan kNN, k = 4.'],
+              ['Hasil', 'I = 0,66 dengan p < 0,001: provinsi dengan selisih tinggi cenderung berdekatan, bukan tersebar acak.'],
+              ['Artinya', 'Program Amankan Gawai bisa difokuskan per kawasan, tidak harus provinsi per provinsi.'],
+              ['Sumber', 'Analisis tim (sheet Statistik Kunci).'],
+            ]} /></p>
           </div>
         </div>
         <div className="zones">

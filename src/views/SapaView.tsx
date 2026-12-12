@@ -7,6 +7,7 @@ import { useStore } from '../state/store'
 import { RecordCard } from '../components/RecordCard'
 import { Roll, Step, StatusLabel, TraceTag, UrgencyTag } from '../components/ui'
 import { LANDED } from '../components/Flight'
+import { InfoTip } from '../components/InfoTip'
 import './dash.css'
 
 type SortKey = 'priority' | 'time' | 'status'
@@ -37,6 +38,8 @@ export function SapaView() {
   const done = reports.filter((r) => r.status === 'Selesai').length
   const urgentOpen = reports.filter((r) => r.urgency === 'Urgen' && r.status !== 'Selesai').length
   const reviewing = reports.filter((r) => r.status === 'Ditinjau platform').length
+  const urgentAll = reports.filter((r) => r.urgency === 'Urgen').length
+  const bySource = (s: string) => reports.filter((r) => r.source === s).length
 
   const rows = useMemo(() => {
     const needle = q.trim().toLowerCase()
@@ -88,15 +91,32 @@ export function SapaView() {
         </div>
       </header>
 
-      <div className="tally">
-        <div><span className="lbl">Laporan masuk</span><b><Roll value={reports.length} /></b><small>11 Desember 2026</small></div>
-        <div><span className="lbl">Urgen belum selesai</span><b className="t-urgent"><Roll value={urgentOpen} /></b><small>diteruskan ke SAPA 129</small></div>
-        <div><span className="lbl">Ditinjau platform</span><b><Roll value={reviewing} /></b><small>menunggu tindakan platform</small></div>
-        <div><span className="lbl">Selesai</span><b><Roll value={done} /></b><small>orang tua sudah diberi tahu</small></div>
+      <div className="tally" data-tour="sapa-tally">
+        <div><span className="lbl"><span>Laporan masuk<InfoTip label="Laporan masuk" rows={[
+          ['Apa ini', 'Semua laporan hari ini (11 Desember 2026) di antrean SAPA 129.'],
+          ['Cara hitung', <>{reports.length} = {bySource('Aplikasi')} dari aplikasi orang tua + {bySource('SAPA 129')} lewat telepon SAPA 129 + {bySource('Deteksi otomatis')} deteksi otomatis.</>],
+          ['Satuan', 'Laporan, bukan anak. Satu anak bisa punya beberapa laporan.'],
+          ['Sumber', 'Data ilustrasi prototipe (sheet Laporan), bertambah saat laporan baru dikirim.'],
+        ]} /></span></span><b><Roll value={reports.length} /></b><small>11 Desember 2026</small></div>
+        <div><span className="lbl"><span>Urgen belum selesai<InfoTip label="Urgen belum selesai" rows={[
+          ['Apa ini', 'Laporan berurgensi Urgen yang statusnya belum Selesai: beban kerja paling mendesak bagi petugas.'],
+          ['Cara hitung', <>{urgentOpen} = {urgentAll} laporan Urgen − {urgentAll - urgentOpen} yang sudah selesai.</>],
+          ['Kapan Urgen', 'Konten eksplisit/seksual, grooming (orang asing meminta foto), atau ajakan judi online. Ketiganya diteruskan otomatis ke SAPA 129.'],
+          ['Sumber', 'Aturan sheet Kategori; data ilustrasi.'],
+        ]} /></span></span><b className="t-urgent"><Roll value={urgentOpen} /></b><small>diteruskan ke SAPA 129</small></div>
+        <div><span className="lbl"><span>Ditinjau platform<InfoTip label="Ditinjau platform" rows={[
+          ['Apa ini', 'Laporan yang sudah diteruskan petugas ke platform dan menunggu tindakannya, misalnya menurunkan konten atau membatasi akun.'],
+          ['Cara hitung', <>Jumlah laporan berstatus Ditinjau platform: {reviewing}.</>],
+          ['Artinya', 'Bila angka ini menumpuk di satu platform, Kemkomdigi bisa menindaklanjutinya di rapor platform.'],
+        ]} /></span></span><b><Roll value={reviewing} /></b><small>menunggu tindakan platform</small></div>
+        <div><span className="lbl"><span>Selesai<InfoTip label="Selesai" rows={[
+          ['Apa ini', 'Laporan yang sudah ditutup petugas. Orang tua mendapat pemberitahuan di aplikasi.'],
+          ['Cara hitung', <>{done} dari {reports.length} laporan ({Math.round((done / Math.max(1, reports.length)) * 100)}%) berstatus Selesai.</>],
+        ]} /></span></span><b><Roll value={done} /></b><small>orang tua sudah diberi tahu</small></div>
       </div>
 
       {trace && (
-        <section className={`tracebox${landed ? ' is-landed' : ''}`} ref={traceRef} aria-labelledby="trace-title">
+        <section className={`tracebox${landed ? ' is-landed' : ''}`} ref={traceRef} aria-labelledby="trace-title" data-tour="sapa-trace">
           <div key={`${trace.id}-${flash}`} className="tracestrip stamp-in">
             <div className="tracestrip-id">
               <h2 id="trace-title" className="lbl"><Step letter="E" title="Evaluasi Urgensi" />Ditelusuri</h2>
@@ -141,12 +161,16 @@ export function SapaView() {
       <section aria-labelledby="queue-title">
         <div className="section-head">
           <div>
-            <h2 id="queue-title"><Step letter="M" title="Masukkan Laporan" />Antrean laporan</h2>
+            <h2 id="queue-title"><Step letter="M" title="Masukkan Laporan" />Antrean laporan<InfoTip label="Cara antrean diurutkan" rows={[
+              ['Urutan bawaan', 'Urgensi dulu (Urgen, Waspada, Rendah), lalu status (yang belum ditangani di atas), lalu waktu terbaru.'],
+              ['Urgensi', 'Ditentukan jenis kejadian. Urgen: konten seksual, grooming, judi online. Waspada: perundungan, nomor asing, penipuan, konten kekerasan. Rendah: konten tidak sesuai usia lainnya.'],
+              ['Disematkan', 'Laporan yang ditelusuri (oranye) selalu berada di baris pertama.'],
+            ]} /></h2>
             <p>{rows.length} dari {reports.length} laporan{filtered ? ' sesuai saringan' : ''}. Pilih baris untuk menelusurinya di ketiga peran.</p>
           </div>
         </div>
 
-        <div className="filters" role="group" aria-label="Saring antrean">
+        <div className="filters" role="group" aria-label="Saring antrean" data-tour="sapa-queue">
           <div className="seg-d" role="radiogroup" aria-label="Urgensi">
             {(['all', ...URGENCY_ORDER] as const).map((u) => (
               <button key={u} role="radio" aria-checked={urgency === u} onClick={() => { setUrgency(u); setLimit(PAGE) }}>
