@@ -219,6 +219,8 @@ input, select { caret-color: var(--ink); }
   .role-label-long { display: none; }
   .stage { display: block; padding: 16px 16px 40px; }
   .device-col { position: static; perspective: none; }
+  /* The parent app is a phone app: keep it phone-width on tablets and small laptops. */
+  .stage[data-view='ortu'] .device-col { max-width: 520px; margin: 0 auto; }
   .device-caption { display: none; }
   .stage[data-view='ortu'] .work { display: none; }
   .stage:not([data-view='ortu']) .device-col { display: none; }
