@@ -66,6 +66,26 @@ export function platformStatus(score: number): PlatformStatus {
   return 'Baik'
 }
 
+/**
+ * Skor kepatuhan PP TUNAS = jumlah poin lima kewajiban PSE dalam PP 17/2025, masing-masing 0–20.
+ * Pemilihan lima kewajiban dan bobot yang sama adalah usulan tim; poin tiap platform adalah ilustrasi
+ * yang dijumlahkan menjadi skor di sheet Platform (34%, 60%, 90%).
+ */
+export interface ComplianceItem { name: string; basis: string; what: string }
+export const COMPLIANCE_ITEMS: ComplianceItem[] = [
+  { name: 'Batas usia dan verifikasi usia', basis: 'Pasal 2 ayat (4) huruf a–b', what: 'Informasi usia minimum pengguna dan mekanisme verifikasi pengguna anak.' },
+  { name: 'Persetujuan orang tua', basis: 'Pasal 7 ayat (1) huruf a; Pasal 9', what: 'Izin orang tua atau wali sebelum anak memakai layanan.' },
+  { name: 'Privasi tinggi secara baku', basis: 'Pasal 7 ayat (1) huruf c, ayat (2) huruf b–c; Pasal 10', what: 'Pengaturan privasi tinggi sejak awal, tanpa profiling anak dan tanpa geolokasi presisi.' },
+  { name: 'Mekanisme pelaporan', basis: 'Pasal 2 ayat (4) huruf c', what: 'Saluran untuk melaporkan penyalahgunaan yang melanggar hak anak.' },
+  { name: 'Penilaian mandiri profil risiko', basis: 'Pasal 5 ayat (6)–(7)', what: 'Menilai tujuh aspek risiko dan melaporkan hasilnya ke Menteri.' },
+]
+export const COMPLIANCE_MAX = 20
+export const COMPLIANCE_POINTS: Record<string, number[]> = {
+  'Platform A': [6, 6, 10, 12, 0],
+  'Platform B': [10, 8, 12, 10, 20],
+  'Platform C': [18, 16, 18, 18, 20],
+}
+
 export const clock = (time: string) => time.slice(11, 16).replace(':', '.')
 
 export function formatMinutes(min: number) {
@@ -107,4 +127,13 @@ export function accessRule(age: number) {
   if (age < 16) return { high: 'Ditolak atau dinonaktifkan', low: 'Boleh dengan izin orang tua' }
   if (age < 18) return { high: 'Boleh dengan izin orang tua dan pengaturan aman', low: 'Boleh' }
   return { high: 'Boleh', low: 'Boleh' }
+}
+
+// The breakdown must add up to the score in the workbook; flag drift while developing.
+if (import.meta.env.DEV) {
+  for (const p of platformBase) {
+    const sum = (COMPLIANCE_POINTS[p.name] ?? []).reduce((a, b) => a + b, 0)
+    if (sum !== Math.round(p.compliance * 100)) console.warn(`Rincian skor ${p.name} = ${sum}, sheet Platform = ${p.compliance}`)
+    if (((COMPLIANCE_POINTS[p.name] ?? [])[4] === COMPLIANCE_MAX) !== p.complianceReportSubmitted) console.warn(`Penilaian mandiri ${p.name} tidak cocok dengan laporan_kepatuhan_diserahkan`)
+  }
 }

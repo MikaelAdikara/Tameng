@@ -1,6 +1,6 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useReducer, type ReactNode } from 'react'
 import {
-  DEFAULT_TRACE, DEMO_DATE, DEMO_START, evaluateUrgency, platformBase, platformStatus, seedDevices, seedReports,
+  COMPLIANCE_POINTS, DEFAULT_TRACE, DEMO_DATE, DEMO_START, evaluateUrgency, platformBase, platformStatus, seedDevices, seedReports,
   type Actor, type Device, type Report, type Status,
 } from '../data/model'
 
@@ -117,6 +117,8 @@ function load(): State {
 export interface PlatformRow {
   name: string
   compliance: number
+  /** Poin tiap kewajiban (urutan COMPLIANCE_ITEMS); jumlahnya = compliance × 100. */
+  points: number[]
   status: ReturnType<typeof platformStatus>
   reports: number
   urgent: number
@@ -159,6 +161,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     return {
       name: p.name,
       compliance: p.compliance,
+      points: COMPLIANCE_POINTS[p.name] ?? [],
       status,
       reports: mine.length,
       urgent: mine.filter((r) => r.urgency === 'Urgen').length,

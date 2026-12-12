@@ -1,6 +1,6 @@
-import { useMemo } from 'react'
-import { Check, FileClock, Megaphone, X } from 'lucide-react'
-import { categories, clock, pct, shortCategory } from '../data/model'
+import { useMemo, useState } from 'react'
+import { Check, ChevronDown, FileClock, Megaphone, X } from 'lucide-react'
+import { categories, clock, COMPLIANCE_ITEMS, COMPLIANCE_MAX, pct, shortCategory } from '../data/model'
 import { useStore } from '../state/store'
 import { ComplianceSeal, PlatformTag, Roll, Step, TraceTag } from '../components/ui'
 import { InfoTip } from '../components/InfoTip'
@@ -8,6 +8,7 @@ import './dash.css'
 
 export function KomdigiView() {
   const { reports, platforms, trace, dispatch } = useStore()
+  const [openBreak, setOpenBreak] = useState<string | null>(null)
   const urgent = reports.filter((r) => r.urgency === 'Urgen').length
   const other = reports.length - urgent
 
@@ -31,10 +32,11 @@ export function KomdigiView() {
         <div className="section-head">
           <div>
             <h2 id="rapor-title"><Step letter="G" title="Gaungkan Laporan" />Rapor platform<InfoTip label="Cara membaca rapor" rows={[
-              ['Skor kepatuhan', 'Angka di segel, dalam persen. Nilainya ilustrasi; komponen penyusun skor belum ditetapkan di prototipe.'],
+              ['Skor kepatuhan', <>Angka di segel = jumlah poin lima kewajiban platform dalam PP 17/2025, masing-masing 0–20 poin: batas dan verifikasi usia, persetujuan orang tua, privasi tinggi secara baku, mekanisme pelaporan, serta penilaian mandiri profil risiko. Buka <b>Rincian skor</b> di tiap platform.</>],
+              ['Bobot', 'Kelima kewajiban berbobot sama (usulan tim). PP tidak menetapkan skor; poin tiap platform adalah ilustrasi.'],
               ['Status', 'Di bawah 50% Kritis, 50–79% Waspada, 80% ke atas Baik (Kamus Data).'],
               ['Laporan masuk, Urgen', 'Dihitung langsung dari antrean SAPA 129: jumlah laporan hari ini yang menyebut platform tersebut, dan berapa yang Urgen.'],
-              ['Laporan kepatuhan', 'Apakah platform sudah menyerahkan laporan kepatuhan PP TUNAS. Konteks nyata: 6 dari 8 platform prioritas belum menyerahkannya (Bisnis.com/Antara 2026).'],
+              ['Laporan kepatuhan', 'Di prototipe: apakah laporan penilaian mandiri profil risiko (Pasal 5 ayat 7) sudah diserahkan. Bila belum, kewajiban kelima bernilai 0. Konteks nyata: 6 dari 8 platform prioritas belum menyerahkan laporan kepatuhan (Bisnis.com/Antara 2026).'],
               ['Eskalasi pengawas', 'Di prototipe, otomatis Ya untuk platform berstatus Kritis.'],
             ]} /></h2>
             <p>Skor kepatuhan: di bawah 50% kritis, 50 sampai 79% waspada, 80% ke atas baik.</p>
@@ -75,6 +77,10 @@ export function KomdigiView() {
                   <div><dt className="lbl">Eskalasi pengawas</dt><dd className="fact-flag">{p.escalated ? <><Check aria-hidden="true" />Ya</> : 'Tidak'}</dd></div>
                 </dl>
                 <div className="rapor-act">
+                  <button className="btn btn-sm btn-ghost rapor-break-toggle" aria-expanded={openBreak === p.name} aria-controls={`break-${p.name}`}
+                    onClick={() => setOpenBreak((o) => (o === p.name ? null : p.name))}>
+                    Rincian skor<ChevronDown aria-hidden="true" />
+                  </button>
                   {isTrace && trace && <p className="rapor-trace"><TraceTag /> <span className="serial">{trace.id}</span> tercatat di sini</p>}
                   {p.status === 'Kritis' && (
                     p.warnedAt
@@ -87,6 +93,29 @@ export function KomdigiView() {
                       : <button className="btn btn-sm" onClick={() => dispatch({ type: 'requestCompliance', platform: p.name })}><FileClock aria-hidden="true" />Minta laporan kepatuhan</button>
                   )}
                 </div>
+                {openBreak === p.name && (
+                  <div className="rapor-break" id={`break-${p.name}`}>
+                    <table>
+                      <caption className="sr-only">Rincian skor kepatuhan {p.name}</caption>
+                      <thead><tr><th>Kewajiban (PP 17/2025)</th><th className="num">Poin</th></tr></thead>
+                      <tbody>
+                        {COMPLIANCE_ITEMS.map((it, n) => {
+                          const v = p.points[n] ?? 0
+                          return (
+                            <tr key={it.name}>
+                              <td><span className="rb-name">{it.name}</span><span className="rb-basis">{it.basis} · {it.what}</span></td>
+                              <td className="num">
+                                <span className="rb-bar" aria-hidden="true"><i style={{ width: `${(v / COMPLIANCE_MAX) * 100}%` }} /></span>
+                                <b>{v}</b><span className="muted">/{COMPLIANCE_MAX}</span>
+                              </td>
+                            </tr>
+                          )
+                        })}
+                      </tbody>
+                      <tfoot><tr><td>Skor kepatuhan</td><td className="num"><b>{p.points.reduce((a, b) => a + b, 0)}</b><span className="muted">/100 = {pct(p.compliance)}</span></td></tr></tfoot>
+                    </table>
+                  </div>
+                )}
               </article>
             )
           })}
