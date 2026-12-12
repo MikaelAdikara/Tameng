@@ -1,8 +1,9 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
 
-// Production builds are served from https://<user>.github.io/Tameng/ on GitHub Pages.
-export default defineConfig(({ command }) => ({
+// Relative asset paths: the same build works at a domain root (Vercel) and under a
+// sub-path (GitHub Pages /Tameng/). Routing is hash-based, so no rewrites are needed.
+export default defineConfig({
   plugins: [react()],
-  base: command === 'build' ? '/Tameng/' : '/',
-}))
+  base: './',
+})

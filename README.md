@@ -24,7 +24,7 @@ npm install
 npm run dev
 ```
 
-Build produksi (`npm run build`) memakai base path `/Tameng/` untuk GitHub Pages. Workflow `.github/workflows/deploy.yml` membangun dan menerbitkan setiap push ke `main`.
+Build produksi (`npm run build`) memakai path aset relatif, jadi hasilnya bisa disajikan di root domain (misalnya Vercel) maupun di sub-path GitHub Pages `/Tameng/`. Workflow `.github/workflows/deploy.yml` membangun dan menerbitkan setiap push ke `main`.
 
 ## Data
 
