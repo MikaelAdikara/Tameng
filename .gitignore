@@ -1,0 +1,10 @@
+node_modules
+dist
+.impeccable/review
+.impeccable/mocks
+.impeccable/config.local.json
+*.local
+.claude
+*.tsbuildinfo
+.impeccable/hook.cache.json
+.impeccable/questions

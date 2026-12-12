@@ -1,0 +1,66 @@
+.record {
+  position: relative;
+  background: var(--paper-0);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  overflow: hidden;
+}
+.record.is-traced { border-color: rgb(255 138 61 / 0.6); }
+
+.record-band {
+  position: relative;
+  padding: 14px 18px 14px;
+  background: #111111;
+  border-bottom: 1px solid var(--line);
+  overflow: hidden;
+}
+.record-band-row { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.record-serial { color: var(--serial); font-size: 15px; }
+.record-title { position: relative; margin-top: 6px; font-size: 19px; font-weight: 640; line-height: 1.25; text-wrap: balance; }
+
+.record-fields {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px 16px;
+  padding: 14px 18px;
+}
+.record-fields dd { margin-top: 2px; font-size: 14px; font-weight: 600; }
+.record.is-compact .record-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 12px 14px; }
+.record.is-compact .record-band { padding: 12px 14px; }
+.record.is-compact .record-title { font-size: 16px; }
+
+.record-foot {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  padding: 12px 18px 14px;
+  border-top: 1px dashed var(--line);
+}
+.record.is-compact .record-foot { padding: 12px 14px; }
+
+.steps { list-style: none; padding: 0; display: flex; align-items: center; gap: 0; flex-wrap: wrap; }
+.steps li { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600; color: var(--ink-3); }
+.steps li + li::before { content: ''; width: 18px; height: 1px; background: var(--line); margin: 0 6px; }
+.steps-mark {
+  display: inline-grid; place-items: center;
+  width: 20px; height: 20px; border-radius: 50%;
+  border: 1px solid var(--line); background: var(--paper-0);
+  font-size: 11px; font-weight: 700;
+}
+.steps-mark svg { width: 12px; height: 12px; }
+.steps li.done, .steps li.now { color: var(--ink); }
+.steps li.done .steps-mark { background: var(--ink); border-color: var(--ink); color: var(--on-accent); }
+.steps li.now .steps-mark { background: var(--ok); border-color: var(--ok); color: #04140b; }
+.steps li.done + li::before, .steps li.now + li::before { background: var(--ink); }
+
+.record-log {
+  list-style: none; padding: 10px 18px 14px; margin: 0;
+  border-top: 1px solid var(--line-soft);
+  display: grid; gap: 6px;
+  font-size: 13px;
+}
+.record-log li { display: grid; grid-template-columns: 44px 96px 1fr; gap: 8px; align-items: baseline; }
+.record-log .serial { font-size: 12px; color: var(--ink-3); }
+
+@media (max-width: 720px) {
+  .record-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .record-log li { grid-template-columns: 44px 1fr; }
+  .record-log li span:last-child { grid-column: 2; }
+}

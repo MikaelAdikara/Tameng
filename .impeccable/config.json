@@ -1,0 +1,119 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [
+      ".impeccable/mocks/decision/model-pick.html",
+      ".impeccable/mocks/decision/challenger-gateboard.html"
+    ],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/assigned.html"
+        ],
+        "createdAt": "2026-12-12T05:45:44.114Z",
+        "reason": "agent decision: throwaway decision-round sketch, gitignored and never shipped"
+      },
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/assigned.html"
+        ],
+        "createdAt": "2026-12-12T05:45:44.504Z",
+        "reason": "agent decision: throwaway decision-round sketch, gitignored and never shipped"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/assigned.html"
+        ],
+        "createdAt": "2026-12-12T05:45:44.879Z",
+        "reason": "agent decision: throwaway decision-round sketch, gitignored and never shipped"
+      },
+      {
+        "rule": "tiny-text",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/assigned.html"
+        ],
+        "createdAt": "2026-12-12T05:45:45.271Z",
+        "reason": "agent decision: throwaway decision-round sketch, gitignored and never shipped"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/model-pick.html"
+        ],
+        "createdAt": "2026-12-12T05:45:45.663Z",
+        "reason": "agent decision: throwaway decision-round sketch, gitignored and never shipped"
+      },
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/model-pick.html"
+        ],
+        "createdAt": "2026-12-12T05:45:46.048Z",
+        "reason": "agent decision: throwaway decision-round sketch, gitignored and never shipped"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/model-pick.html"
+        ],
+        "createdAt": "2026-12-12T05:45:46.441Z",
+        "reason": "agent decision: throwaway decision-round sketch, gitignored and never shipped"
+      },
+      {
+        "rule": "tiny-text",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/model-pick.html"
+        ],
+        "createdAt": "2026-12-12T05:45:46.838Z",
+        "reason": "agent decision: throwaway decision-round sketch, gitignored and never shipped"
+      },
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/challenger-gateboard.html"
+        ],
+        "createdAt": "2026-12-12T05:45:47.248Z",
+        "reason": "agent decision: throwaway decision-round sketch, gitignored and never shipped"
+      },
+      {
+        "rule": "undersized-ui-text",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/challenger-gateboard.html"
+        ],
+        "createdAt": "2026-12-12T05:45:47.651Z",
+        "reason": "agent decision: throwaway decision-round sketch, gitignored and never shipped"
+      },
+      {
+        "rule": "low-contrast",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/challenger-gateboard.html"
+        ],
+        "createdAt": "2026-12-12T05:45:48.084Z",
+        "reason": "agent decision: throwaway decision-round sketch, gitignored and never shipped"
+      },
+      {
+        "rule": "tiny-text",
+        "value": "*",
+        "files": [
+          ".impeccable/mocks/decision/challenger-gateboard.html"
+        ],
+        "createdAt": "2026-12-12T05:45:48.475Z",
+        "reason": "agent decision: throwaway decision-round sketch, gitignored and never shipped"
+      }
+    ]
+  }
+}

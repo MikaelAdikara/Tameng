@@ -1,0 +1,726 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T06:26:37+00:00",
+  "title": "Design System: TAMENG",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "neutral",
+        "displayName": "Ground",
+        "canonical": "oklch(0.0% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "paper-0": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "canonical": "oklch(15.4% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "paper-2": {
+        "role": "neutral",
+        "displayName": "Raised",
+        "canonical": "oklch(20.0% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "paper-3": {
+        "role": "neutral",
+        "displayName": "Pressed",
+        "canonical": "oklch(25.2% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "oklch(26.9% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "line-soft": {
+        "role": "neutral",
+        "displayName": "Soft Rule",
+        "canonical": "oklch(22.2% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Bone White",
+        "canonical": "oklch(96.7% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Secondary Ink",
+        "canonical": "oklch(78.3% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Tertiary Ink",
+        "canonical": "oklch(64.0% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "serial": {
+        "role": "neutral",
+        "displayName": "Serial Grey",
+        "canonical": "oklch(87.6% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "on-accent": {
+        "role": "neutral",
+        "displayName": "On-Accent Black",
+        "canonical": "oklch(0.0% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "ortu": {
+        "role": "secondary",
+        "displayName": "Guardian Teal",
+        "canonical": "oklch(75.2% 0.131 173)",
+        "tonalRamp": [
+          "oklch(15% 0.041 173)",
+          "oklch(26% 0.072 173)",
+          "oklch(38% 0.103 173)",
+          "oklch(49% 0.131 173)",
+          "oklch(61% 0.131 173)",
+          "oklch(72% 0.130 173)",
+          "oklch(84% 0.099 173)",
+          "oklch(95% 0.068 173)"
+        ]
+      },
+      "sapa": {
+        "role": "secondary",
+        "displayName": "Hotline Violet",
+        "canonical": "oklch(71.6% 0.160 290)",
+        "tonalRamp": [
+          "oklch(15% 0.050 290)",
+          "oklch(26% 0.088 290)",
+          "oklch(38% 0.126 290)",
+          "oklch(49% 0.160 290)",
+          "oklch(61% 0.160 290)",
+          "oklch(72% 0.159 290)",
+          "oklch(84% 0.121 290)",
+          "oklch(95% 0.083 290)"
+        ]
+      },
+      "komdigi": {
+        "role": "secondary",
+        "displayName": "Regulator Blue",
+        "canonical": "oklch(71.6% 0.150 255)",
+        "tonalRamp": [
+          "oklch(15% 0.047 255)",
+          "oklch(26% 0.083 255)",
+          "oklch(38% 0.119 255)",
+          "oklch(49% 0.150 255)",
+          "oklch(61% 0.150 255)",
+          "oklch(72% 0.150 255)",
+          "oklch(84% 0.114 255)",
+          "oklch(95% 0.078 255)"
+        ]
+      },
+      "urgent": {
+        "role": "tertiary",
+        "displayName": "Signal Red",
+        "canonical": "oklch(69.6% 0.196 16)",
+        "tonalRamp": [
+          "oklch(15% 0.061 16)",
+          "oklch(26% 0.108 16)",
+          "oklch(38% 0.155 16)",
+          "oklch(49% 0.196 16)",
+          "oklch(61% 0.196 16)",
+          "oklch(72% 0.196 16)",
+          "oklch(84% 0.149 16)",
+          "oklch(95% 0.102 16)"
+        ]
+      },
+      "urgent-ink": {
+        "role": "tertiary",
+        "displayName": "Signal Red Ink",
+        "canonical": "oklch(78.4% 0.128 12)",
+        "tonalRamp": [
+          "oklch(15% 0.040 12)",
+          "oklch(26% 0.070 12)",
+          "oklch(38% 0.101 12)",
+          "oklch(49% 0.128 12)",
+          "oklch(61% 0.128 12)",
+          "oklch(72% 0.127 12)",
+          "oklch(84% 0.097 12)",
+          "oklch(95% 0.067 12)"
+        ]
+      },
+      "alert": {
+        "role": "tertiary",
+        "displayName": "Caution Amber",
+        "canonical": "oklch(84.4% 0.140 85)",
+        "tonalRamp": [
+          "oklch(15% 0.044 85)",
+          "oklch(26% 0.077 85)",
+          "oklch(38% 0.111 85)",
+          "oklch(49% 0.140 85)",
+          "oklch(61% 0.140 85)",
+          "oklch(72% 0.140 85)",
+          "oklch(84% 0.106 85)",
+          "oklch(95% 0.073 85)"
+        ]
+      },
+      "alert-ink": {
+        "role": "tertiary",
+        "displayName": "Caution Amber Ink",
+        "canonical": "oklch(87.8% 0.113 86)",
+        "tonalRamp": [
+          "oklch(15% 0.035 86)",
+          "oklch(26% 0.062 86)",
+          "oklch(38% 0.089 86)",
+          "oklch(49% 0.113 86)",
+          "oklch(61% 0.113 86)",
+          "oklch(72% 0.113 86)",
+          "oklch(84% 0.086 86)",
+          "oklch(95% 0.059 86)"
+        ]
+      },
+      "ok": {
+        "role": "tertiary",
+        "displayName": "Clear Green",
+        "canonical": "oklch(76.8% 0.157 157)",
+        "tonalRamp": [
+          "oklch(15% 0.049 157)",
+          "oklch(26% 0.086 157)",
+          "oklch(38% 0.124 157)",
+          "oklch(49% 0.157 157)",
+          "oklch(61% 0.157 157)",
+          "oklch(72% 0.157 157)",
+          "oklch(84% 0.119 157)",
+          "oklch(95% 0.082 157)"
+        ]
+      },
+      "ok-ink": {
+        "role": "tertiary",
+        "displayName": "Clear Green Ink",
+        "canonical": "oklch(84.0% 0.121 159)",
+        "tonalRamp": [
+          "oklch(15% 0.038 159)",
+          "oklch(26% 0.067 159)",
+          "oklch(38% 0.096 159)",
+          "oklch(49% 0.121 159)",
+          "oklch(61% 0.121 159)",
+          "oklch(72% 0.121 159)",
+          "oklch(84% 0.092 159)",
+          "oklch(95% 0.063 159)"
+        ]
+      },
+      "trace": {
+        "role": "tertiary",
+        "displayName": "Trace Orange",
+        "canonical": "oklch(75.0% 0.167 51)",
+        "tonalRamp": [
+          "oklch(15% 0.052 51)",
+          "oklch(26% 0.092 51)",
+          "oklch(38% 0.132 51)",
+          "oklch(49% 0.167 51)",
+          "oklch(61% 0.167 51)",
+          "oklch(72% 0.166 51)",
+          "oklch(84% 0.127 51)",
+          "oklch(95% 0.087 51)"
+        ]
+      },
+      "trace-ink": {
+        "role": "tertiary",
+        "displayName": "Trace Orange Ink",
+        "canonical": "oklch(82.5% 0.114 55)",
+        "tonalRamp": [
+          "oklch(15% 0.036 55)",
+          "oklch(26% 0.063 55)",
+          "oklch(38% 0.090 55)",
+          "oklch(49% 0.114 55)",
+          "oklch(61% 0.114 55)",
+          "oklch(72% 0.114 55)",
+          "oklch(84% 0.086 55)",
+          "oklch(95% 0.059 55)"
+        ]
+      },
+      "hair": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      },
+      "ortu-tint": {
+        "role": "secondary",
+        "displayName": "Guardian Teal Tint",
+        "tonalRamp": [
+          "oklch(15% 0.041 173)",
+          "oklch(26% 0.072 173)",
+          "oklch(38% 0.103 173)",
+          "oklch(49% 0.131 173)",
+          "oklch(61% 0.131 173)",
+          "oklch(72% 0.130 173)",
+          "oklch(84% 0.099 173)",
+          "oklch(95% 0.068 173)"
+        ]
+      },
+      "sapa-tint": {
+        "role": "secondary",
+        "displayName": "Hotline Violet Tint",
+        "tonalRamp": [
+          "oklch(15% 0.050 290)",
+          "oklch(26% 0.088 290)",
+          "oklch(38% 0.126 290)",
+          "oklch(49% 0.160 290)",
+          "oklch(61% 0.160 290)",
+          "oklch(72% 0.159 290)",
+          "oklch(84% 0.121 290)",
+          "oklch(95% 0.083 290)"
+        ]
+      },
+      "komdigi-tint": {
+        "role": "secondary",
+        "displayName": "Regulator Blue Tint",
+        "tonalRamp": [
+          "oklch(15% 0.047 255)",
+          "oklch(26% 0.083 255)",
+          "oklch(38% 0.119 255)",
+          "oklch(49% 0.150 255)",
+          "oklch(61% 0.150 255)",
+          "oklch(72% 0.150 255)",
+          "oklch(84% 0.114 255)",
+          "oklch(95% 0.078 255)"
+        ]
+      },
+      "urgent-tint": {
+        "role": "tertiary",
+        "displayName": "Signal Red Tint",
+        "tonalRamp": [
+          "oklch(15% 0.061 16)",
+          "oklch(26% 0.108 16)",
+          "oklch(38% 0.155 16)",
+          "oklch(49% 0.196 16)",
+          "oklch(61% 0.196 16)",
+          "oklch(72% 0.196 16)",
+          "oklch(84% 0.149 16)",
+          "oklch(95% 0.102 16)"
+        ]
+      },
+      "alert-tint": {
+        "role": "tertiary",
+        "displayName": "Caution Amber Tint",
+        "tonalRamp": [
+          "oklch(15% 0.044 85)",
+          "oklch(26% 0.077 85)",
+          "oklch(38% 0.111 85)",
+          "oklch(49% 0.140 85)",
+          "oklch(61% 0.140 85)",
+          "oklch(72% 0.140 85)",
+          "oklch(84% 0.106 85)",
+          "oklch(95% 0.073 85)"
+        ]
+      },
+      "ok-tint": {
+        "role": "tertiary",
+        "displayName": "Clear Green Tint",
+        "tonalRamp": [
+          "oklch(15% 0.049 157)",
+          "oklch(26% 0.086 157)",
+          "oklch(38% 0.124 157)",
+          "oklch(49% 0.157 157)",
+          "oklch(61% 0.157 157)",
+          "oklch(72% 0.157 157)",
+          "oklch(84% 0.119 157)",
+          "oklch(95% 0.082 157)"
+        ]
+      },
+      "trace-tint": {
+        "role": "tertiary",
+        "displayName": "Trace Orange Tint",
+        "tonalRamp": [
+          "oklch(15% 0.052 51)",
+          "oklch(26% 0.092 51)",
+          "oklch(38% 0.132 51)",
+          "oklch(49% 0.167 51)",
+          "oklch(61% 0.167 51)",
+          "oklch(72% 0.166 51)",
+          "oklch(84% 0.127 51)",
+          "oklch(95% 0.087 51)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "View heading on each desk; 26px under 720px."
+      },
+      "title-phone": {
+        "displayName": "Phone Title",
+        "purpose": "Parent app greeting and screen titles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Section heads, record titles, sheet titles."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Tally numbers; roll to new values on change."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text; tabular numerals globally."
+      },
+      "body-small": {
+        "displayName": "Body Small",
+        "purpose": "Metadata, sub-lines, notes."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Sentence-case field labels, tally captions, table headers."
+      },
+      "serial": {
+        "displayName": "Serial",
+        "purpose": "Report IDs, credential serial, hotline numbers, log times."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "TAMENG name in the top bar; the only uppercase tracked setting in UI chrome."
+      }
+    },
+    "shadows": [
+      {
+        "name": "phone-body",
+        "value": "inset 0 0 0 1px rgb(255 255 255 / 0.10), inset 0 2px 1px rgb(255 255 255 / 0.12), 0 50px 90px -30px rgb(0 0 0 / 0.85), 0 18px 36px -18px rgb(0 0 0 / 0.7)",
+        "purpose": "Machined desktop presentation phone only."
+      },
+      {
+        "name": "flight",
+        "value": "0 24px 50px -12px rgb(0 0 0 / 0.9)",
+        "purpose": "The in-flight report copy."
+      },
+      {
+        "name": "sheet",
+        "value": "0 -20px 50px rgb(0 0 0 / 0.6)",
+        "purpose": "Bottom sheets inside the phone."
+      },
+      {
+        "name": "landed-pulse",
+        "value": "0 0 0 12px rgb(255 138 61 / 0)",
+        "purpose": "Keyframe end of a one-shot ring from rgb(255 138 61 / 0.5) when the traced record lands; state response only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The single easing curve for state, view and roll transitions."
+      },
+      {
+        "name": "t-press",
+        "value": "150ms",
+        "purpose": "Press feedback, hover fills, border shifts; buttons scale to 0.97."
+      },
+      {
+        "name": "t-state",
+        "value": "240ms",
+        "purpose": "Tab, segment and verdict state changes."
+      },
+      {
+        "name": "t-view",
+        "value": "420ms",
+        "purpose": "Screen and desk changes (rise 10-14px with opacity)."
+      },
+      {
+        "name": "spring-role-pill",
+        "value": "spring stiffness 420, damping 36",
+        "purpose": "Selected role-tab pill sliding between tabs."
+      },
+      {
+        "name": "spring-credential",
+        "value": "k 60, d 13 (flip k 90, d 14)",
+        "purpose": "Lencana Usia tilt and flip."
+      },
+      {
+        "name": "spring-flight",
+        "value": "spring stiffness 70, damping 15, mass 1",
+        "purpose": "Report flight progress along a quadratic arc."
+      },
+      {
+        "name": "roll",
+        "value": "900ms ease-out",
+        "purpose": "Tally figures rolling to a new value."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "prefers-reduced-motion: reduce",
+        "purpose": "Durations collapse to 1ms, phone and credential geometry stay still, the flight is skipped."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "560px"
+      },
+      {
+        "name": "compact",
+        "value": "720px"
+      },
+      {
+        "name": "tablet",
+        "value": "900px"
+      },
+      {
+        "name": "desktop",
+        "value": "1180px"
+      },
+      {
+        "name": "wide",
+        "value": "1680px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Bone-white pill for the main action; a role hue replaces the fill when the action belongs to that role.",
+      "html": "<button class=\"ds-btn ds-btn-primary\">Kirim laporan</button>",
+      "css": ".ds-btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:40px; padding:0 16px; border-radius:999px; border:1px solid var(--line,#262626); background:var(--paper-2,#161616); font-family:var(--font, 'Archivo Variable', Archivo, system-ui, sans-serif); font-size:14px; font-weight:560; color:var(--ink,#f4f4f4); cursor:pointer; transition:background-color 150ms cubic-bezier(0.16,1,0.3,1), border-color 150ms cubic-bezier(0.16,1,0.3,1), transform 150ms cubic-bezier(0.16,1,0.3,1), filter 150ms cubic-bezier(0.16,1,0.3,1); } .ds-btn:hover { background:#1d1d1d; border-color:#333; } .ds-btn:active { transform:scale(0.97); } .ds-btn:focus-visible { outline:2px solid var(--ink,#f4f4f4); outline-offset:2px; } .ds-btn svg { width:17px; height:17px; } .ds-btn-primary { background:var(--ink,#f4f4f4); border-color:transparent; color:var(--on-accent,#000); } .ds-btn-primary:hover { background:var(--ink,#f4f4f4); border-color:transparent; filter:brightness(1.1); }"
+    },
+    {
+      "name": "Role Primary Button (SAPA 129)",
+      "kind": "button",
+      "refersTo": "button-role-sapa",
+      "description": "Primary action owned by the SAPA 129 role, in its violet.",
+      "html": "<button class=\"ds-btn ds-btn-sapa\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z\"/></svg>Hubungi SAPA 129</button>",
+      "css": ".ds-btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:40px; padding:0 16px; border-radius:999px; border:1px solid var(--line,#262626); background:var(--paper-2,#161616); font-family:var(--font, 'Archivo Variable', Archivo, system-ui, sans-serif); font-size:14px; font-weight:560; color:var(--ink,#f4f4f4); cursor:pointer; transition:background-color 150ms cubic-bezier(0.16,1,0.3,1), border-color 150ms cubic-bezier(0.16,1,0.3,1), transform 150ms cubic-bezier(0.16,1,0.3,1), filter 150ms cubic-bezier(0.16,1,0.3,1); } .ds-btn:hover { background:#1d1d1d; border-color:#333; } .ds-btn:active { transform:scale(0.97); } .ds-btn:focus-visible { outline:2px solid var(--ink,#f4f4f4); outline-offset:2px; } .ds-btn svg { width:17px; height:17px; } .ds-btn-sapa { background:var(--sapa,#a48fff); border-color:transparent; color:var(--on-accent,#000); } .ds-btn-sapa:hover { background:var(--sapa,#a48fff); border-color:transparent; filter:brightness(1.1); }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Raised grey pill with a rule border for secondary actions.",
+      "html": "<button class=\"ds-btn\">Lihat semua</button>",
+      "css": ".ds-btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:40px; padding:0 16px; border-radius:999px; border:1px solid var(--line,#262626); background:var(--paper-2,#161616); font-family:var(--font, 'Archivo Variable', Archivo, system-ui, sans-serif); font-size:14px; font-weight:560; color:var(--ink,#f4f4f4); cursor:pointer; transition:background-color 150ms cubic-bezier(0.16,1,0.3,1), border-color 150ms cubic-bezier(0.16,1,0.3,1), transform 150ms cubic-bezier(0.16,1,0.3,1), filter 150ms cubic-bezier(0.16,1,0.3,1); } .ds-btn:hover { background:#1d1d1d; border-color:#333; } .ds-btn:active { transform:scale(0.97); } .ds-btn:focus-visible { outline:2px solid var(--ink,#f4f4f4); outline-offset:2px; } .ds-btn svg { width:17px; height:17px; }"
+    },
+    {
+      "name": "Urgent Button",
+      "kind": "button",
+      "refersTo": "button-urgent",
+      "description": "Signal-red pill for actions on urgent records.",
+      "html": "<button class=\"ds-btn ds-btn-urgent\">Eskalasi</button>",
+      "css": ".ds-btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:40px; padding:0 16px; border-radius:999px; border:1px solid var(--line,#262626); background:var(--paper-2,#161616); font-family:var(--font, 'Archivo Variable', Archivo, system-ui, sans-serif); font-size:14px; font-weight:560; color:var(--ink,#f4f4f4); cursor:pointer; transition:background-color 150ms cubic-bezier(0.16,1,0.3,1), border-color 150ms cubic-bezier(0.16,1,0.3,1), transform 150ms cubic-bezier(0.16,1,0.3,1), filter 150ms cubic-bezier(0.16,1,0.3,1); } .ds-btn:hover { background:#1d1d1d; border-color:#333; } .ds-btn:active { transform:scale(0.97); } .ds-btn:focus-visible { outline:2px solid var(--ink,#f4f4f4); outline-offset:2px; } .ds-btn svg { width:17px; height:17px; } .ds-btn-urgent { background:var(--urgent,#ff5d72); border-color:transparent; color:#000; } .ds-btn-urgent:hover { background:var(--urgent,#ff5d72); border-color:transparent; filter:brightness(1.1); }"
+    },
+    {
+      "name": "Status Tags",
+      "kind": "chip",
+      "refersTo": "tag-urgent",
+      "description": "Tinted tag with inset ring, always icon plus word; trace tag marks the followed record.",
+      "html": "<span class=\"ds-tag ds-tag-urgent\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10\"/><path d=\"M12 8v4\"/><path d=\"M12 16h.01\"/></svg>Urgen</span> <span class=\"ds-tag ds-tag-alert\">Waspada</span> <span class=\"ds-tag ds-tag-trace\">Ditelusuri</span>",
+      "css": ".ds-tag { display:inline-flex; align-items:center; gap:5px; height:24px; padding:0 9px; border-radius:6px; font-family:var(--font, 'Archivo Variable', Archivo, system-ui, sans-serif); font-size:12px; font-weight:600; letter-spacing:0.005em; white-space:nowrap; } .ds-tag svg { width:13px; height:13px; } .ds-tag-urgent { background:var(--urgent-tint,rgb(255 93 114 / 0.14)); color:var(--urgent-ink,#ff95a3); box-shadow:inset 0 0 0 1px rgb(255 93 114 / 0.38); } .ds-tag-alert { background:var(--alert-tint,rgb(246 196 83 / 0.14)); color:var(--alert-ink,#f8d27c); box-shadow:inset 0 0 0 1px rgb(246 196 83 / 0.34); } .ds-tag-trace { background:var(--trace-tint,rgb(255 138 61 / 0.12)); color:var(--trace-ink,#ffb27c); box-shadow:inset 0 0 0 1px rgb(255 138 61 / 0.55); }"
+    },
+    {
+      "name": "Search Input",
+      "kind": "input",
+      "refersTo": "input-search",
+      "description": "Pill field on surface with a leading icon; focus lightens the border, no glow.",
+      "html": "<label class=\"ds-search\"><svg viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/></svg><input placeholder=\"Cari nomor atau kategori\"></label>",
+      "css": ".ds-search { position:relative; display:block; width:320px; } .ds-search svg { position:absolute; left:13px; top:50%; transform:translateY(-50%); width:16px; height:16px; color:var(--ink-3,#8c8c8c); } .ds-search input { width:100%; height:40px; padding:0 14px 0 36px; border:1px solid var(--line,#262626); border-radius:999px; background:var(--paper-0,#0c0c0c); color:var(--ink,#f4f4f4); font-family:var(--font, 'Archivo Variable', Archivo, system-ui, sans-serif); font-size:14px; transition:border-color 150ms cubic-bezier(0.16,1,0.3,1); } .ds-search input::placeholder { color:var(--ink-3,#8c8c8c); } .ds-search input:hover { border-color:#333; } .ds-search input:focus-visible { outline:none; border-color:var(--ink-2,#b8b8b8); }"
+    },
+    {
+      "name": "Role Tabs",
+      "kind": "nav",
+      "refersTo": "role-tab-selected",
+      "description": "Pill tabs with a role dot; the selected tab sits on a raised pill.",
+      "html": "<nav class=\"ds-roles\"><button class=\"ds-role\" aria-selected=\"true\" style=\"--role:#a48fff\"><span class=\"ds-dot\"></span>SAPA 129<span class=\"ds-count\">2</span></button><button class=\"ds-role\" style=\"--role:#5ea5ff\"><span class=\"ds-dot\"></span>Kemkomdigi</button><button class=\"ds-role\" style=\"--role:#b8b8b8\"><span class=\"ds-dot\"></span>Tentang &amp; Data</button></nav>",
+      "css": ".ds-roles { display:flex; gap:2px; padding:12px; background:#000; } .ds-role { display:inline-flex; align-items:center; gap:8px; height:38px; padding:0 15px; border:0; border-radius:999px; background:transparent; font-family:var(--font, 'Archivo Variable', Archivo, system-ui, sans-serif); font-size:14px; font-weight:620; color:var(--ink-3,#8c8c8c); cursor:pointer; transition:color 240ms cubic-bezier(0.16,1,0.3,1), background-color 240ms cubic-bezier(0.16,1,0.3,1); } .ds-role:hover { color:var(--ink,#f4f4f4); } .ds-role:focus-visible { outline:2px solid var(--ink,#f4f4f4); outline-offset:2px; } .ds-role[aria-selected='true'] { color:var(--ink,#f4f4f4); background:var(--paper-2,#161616); box-shadow:inset 0 0 0 1px var(--line,#262626); } .ds-dot { width:7px; height:7px; border-radius:50%; background:var(--role); opacity:0.55; } .ds-role[aria-selected='true'] .ds-dot { opacity:1; } .ds-count { min-width:20px; height:20px; padding:0 6px; border-radius:10px; display:inline-grid; place-items:center; font-size:11px; font-weight:750; background:var(--urgent,#ff5d72); color:#fff; }"
+    },
+    {
+      "name": "Record Card",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Flat bordered record: serial band, sentence-case field grid, step progress; trace border when followed.",
+      "html": "<article class=\"ds-record is-traced\"><div class=\"ds-record-band\"><span class=\"ds-serial\">LP-0115</span><h3>Orang asing meminta foto</h3></div><dl class=\"ds-fields\"><div><dt>Anak</dt><dd>12 th</dd></div><div><dt>Platform</dt><dd>Platform B</dd></div><div><dt>Waktu</dt><dd>15.42 WIB</dd></div></dl></article>",
+      "css": ".ds-record { width:360px; background:var(--paper-0,#0c0c0c); border:1px solid var(--line,#262626); border-radius:12px; overflow:hidden; font-family:var(--font, 'Archivo Variable', Archivo, system-ui, sans-serif); color:var(--ink,#f4f4f4); transition:border-color 240ms cubic-bezier(0.16,1,0.3,1); } .ds-record:hover { border-color:#333; } .ds-record.is-traced { border-color:rgb(255 138 61 / 0.6); } .ds-record-band { padding:14px 18px; background:#111; border-bottom:1px solid var(--line,#262626); } .ds-serial { font-family:var(--mono,'Spline Sans Mono',ui-monospace,monospace); font-weight:600; letter-spacing:0.02em; font-size:15px; color:var(--serial,#d6d6d6); } .ds-record h3 { margin:6px 0 0; font-size:19px; font-weight:640; line-height:1.25; letter-spacing:-0.012em; } .ds-fields { display:grid; grid-template-columns:repeat(3,1fr); gap:12px 16px; padding:14px 18px; margin:0; } .ds-fields dt { font-size:12px; font-weight:520; color:var(--ink-3,#8c8c8c); } .ds-fields dd { margin:2px 0 0; font-size:14px; font-weight:600; }"
+    },
+    {
+      "name": "Tally Strip",
+      "kind": "custom",
+      "refersTo": "panel",
+      "description": "One bordered block of ruled cells with label, rolling figure, caption; never separate KPI cards.",
+      "html": "<div class=\"ds-tally\"><div><span>Laporan masuk</span><b>121</b><small>ilustrasi</small></div><div><span>Urgen belum selesai</span><b class=\"u\">9</b><small>diteruskan ke SAPA 129</small></div><div><span>Selesai</span><b>64</b><small>orang tua diberi tahu</small></div></div>",
+      "css": ".ds-tally { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); width:560px; border:1px solid var(--line,#262626); border-radius:12px; background:var(--paper-0,#0c0c0c); overflow:hidden; font-family:var(--font, 'Archivo Variable', Archivo, system-ui, sans-serif); color:var(--ink,#f4f4f4); font-variant-numeric:tabular-nums; } .ds-tally > div { padding:16px 20px 18px; border-left:1px solid var(--line-soft,#1b1b1b); } .ds-tally > div:first-child { border-left:0; } .ds-tally span { font-size:12px; font-weight:520; color:var(--ink-3,#8c8c8c); } .ds-tally b { display:block; margin-top:6px; font-size:34px; font-weight:620; line-height:1.1; letter-spacing:-0.03em; } .ds-tally b.u { color:var(--urgent-ink,#ff95a3); } .ds-tally small { display:block; margin-top:3px; font-size:13px; color:var(--ink-3,#8c8c8c); }"
+    },
+    {
+      "name": "Trace Strip",
+      "kind": "custom",
+      "refersTo": "tag-trace",
+      "description": "The one-line record being traced on the SAPA desk; the flight lands here.",
+      "html": "<div class=\"ds-trace\"><div><span class=\"ds-trace-l\">Ditelusuri</span><span class=\"ds-serial\">LP-0115</span></div><div><b>Orang asing meminta foto</b><small>Platform B · 15.42 WIB</small></div></div>",
+      "css": ".ds-trace { display:grid; grid-template-columns:auto 1fr; gap:8px 20px; align-items:center; width:520px; padding:14px 16px 14px 18px; background:rgb(255 138 61 / 0.06); border:1px solid rgb(255 138 61 / 0.55); border-radius:12px; font-family:var(--font, 'Archivo Variable', Archivo, system-ui, sans-serif); color:var(--ink,#f4f4f4); } .ds-trace > div { display:grid; gap:2px; } .ds-trace-l { font-size:12px; font-weight:560; color:var(--trace-ink,#ffb27c); } .ds-serial { font-family:var(--mono,'Spline Sans Mono',ui-monospace,monospace); font-weight:600; letter-spacing:0.02em; font-size:17px; color:var(--serial,#d6d6d6); } .ds-trace b { font-size:16px; font-weight:620; letter-spacing:-0.01em; } .ds-trace small { font-size:13px; color:var(--ink-2,#b8b8b8); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Credential in the Dark",
+    "overview": "Everything sits on a pure black ground. Surfaces are flat near-black planes cut out by one-pixel neutral borders, and the only object that catches light is the Lencana Usia: a graphite card whose diffraction foil shifts as it is tilted. The rest of the interface stays quiet so that object can carry the brand. Greys do the structural work. Colour is a signal, never decoration: a role dot says whose desk you are at, a status colour says how dangerous a report is, and one orange says \"this is the record we are following\" in every role at once.\n\nThe density suits an operations desk shown on a shared screen: ruled tables, tally strips and record cards with sentence-case field labels, headings set firm but not shouting (Archivo at 620 to 680), and serials in a monospace so a report number reads like it was printed on a document. Motion is short and deliberate (150 / 240 / 420 ms on one expo ease-out curve). There are two set pieces, and only two: the credential, and the report flying from the phone to the desk that receives it.\n\nThe world turns down two defaults by name: the GovTech look (white sidebar, KPI cards, one blue accent) and the generic dark SaaS look (near-black with a neon accent and glowing edges). On this black there is no navy cast, no coloured glow, no frosted glass.",
+    "keyCharacteristics": [
+      "Pure black ground (#000) with a short stepped ramp of neutral near-blacks; no hue in any neutral.",
+      "Depth from one-pixel borders and tonal steps, not shadows or glow.",
+      "Colour only for meaning: three role hues, three status hues, one trace orange.",
+      "Archivo Variable at moderate weights with tight negative tracking on headings; Spline Sans Mono for serials, phone numbers and timestamps.",
+      "Sentence-case labels throughout the interface chrome.",
+      "One WebGL holographic credential, and one spring-driven report flight."
+    ],
+    "rules": [
+      {
+        "name": "The Meaning-Only Rule",
+        "body": "A saturated colour on screen must answer \"whose role?\", \"how urgent?\" or \"is this the traced record?\". If it answers none of these, it is grey.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Trace Rule",
+        "body": "Trace orange marks exactly one record at a time and looks identical in every role. Never use it for emphasis, links or calls to action.",
+        "section": "colors"
+      },
+      {
+        "name": "The Label-With-Colour Rule",
+        "body": "Status colour always comes with a word and an icon (Urgen with a shield, Waspada with a triangle, Rendah with an info mark). Colour alone never encodes state.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sentence-Case Rule",
+        "body": "Labels, tabs, table headers and section heads are sentence case at normal tracking. Uppercase with wide tracking belongs only to the wordmark and to the field labels printed on the credential face, where it is the native voice of an ID card.",
+        "section": "typography"
+      },
+      {
+        "name": "The Moderate Weight Rule",
+        "body": "Interface headings stay between 620 and 680 and get their firmness from negative tracking. The 800-weight expanded numeral exists only on the credential's age figure.",
+        "section": "typography"
+      },
+      {
+        "name": "The Border-Not-Glow Rule",
+        "body": "On black, separation comes from a one-pixel neutral border or a step in the ramp. Never from a glow, a coloured shadow or a blurred backdrop.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the ground pure black (#000) and every neutral a true grey with no hue.",
+      "Do separate surfaces with one-pixel rules and the near-black ramp; panels stay flat.",
+      "Do give each role's hue only to that role's dot, step seals, own primary action and selected state.",
+      "Do pair every status colour with a word and an icon.",
+      "Do mark the traced record with the same orange border and tint wherever it appears, in every role.",
+      "Do set interface labels in sentence case, with headings at 620-680 and negative tracking.",
+      "Do set serials, phone numbers and log times in Spline Sans Mono; set figures in Archivo with tabular numerals.",
+      "Do keep motion on 150 / 240 / 420 ms with the expo ease-out curve, and give every animation a reduced-motion path that keeps geometry still.",
+      "Do keep holographic foil on genuineness marks (the credential) only, within its mask."
+    ],
+    "donts": [
+      "Don't add navy or blue casts to the ground, scrims or neutral tags.",
+      "Don't use coloured glows, neon edges or backdrop blur on any surface.",
+      "Don't put guilloche linework on interface panels; it is printed only on the credential faces.",
+      "Don't use uppercase, letter-spaced kickers or eyebrow labels above headings.",
+      "Don't use trace orange for emphasis, links or calls to action.",
+      "Don't add a third set-piece animation alongside the credential and the flight.",
+      "Don't build KPI-card grids; figures live in ruled tally strips and single ruled lines."
+    ]
+  }
+}

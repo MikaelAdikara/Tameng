@@ -1,0 +1,2013 @@
+{
+ "parents": [
+  {
+   "id": "OT-001",
+   "name": "Ibu Ayu",
+   "ikdVerified": true,
+   "province": "DI Yogyakarta"
+  },
+  {
+   "id": "OT-002",
+   "name": "Bapak Rudi",
+   "ikdVerified": true,
+   "province": "Jawa Barat"
+  },
+  {
+   "id": "OT-003",
+   "name": "Ibu Sari",
+   "ikdVerified": false,
+   "province": "Nusa Tenggara Barat"
+  }
+ ],
+ "children": [
+  {
+   "id": "AN-001",
+   "nickname": "Bilqis",
+   "age": 9,
+   "parentId": "OT-001"
+  },
+  {
+   "id": "AN-002",
+   "nickname": "Kiko",
+   "age": 12,
+   "parentId": "OT-002"
+  },
+  {
+   "id": "AN-003",
+   "nickname": "Billy",
+   "age": 10,
+   "parentId": "OT-003"
+  }
+ ],
+ "devices": [
+  {
+   "id": "PR-001",
+   "childId": "AN-001",
+   "name": "HP Bilqis",
+   "kind": "HP",
+   "shared": true,
+   "childMode": false,
+   "lastActive": "2026-12-11 15:30",
+   "screenMinutes": 252
+  },
+  {
+   "id": "PR-002",
+   "childId": "AN-001",
+   "name": "Tab Bilqis",
+   "kind": "Tablet",
+   "shared": false,
+   "childMode": true,
+   "lastActive": "2026-12-11 09:45",
+   "screenMinutes": 95
+  },
+  {
+   "id": "PR-003",
+   "childId": "AN-002",
+   "name": "HP Kiko",
+   "kind": "HP",
+   "shared": false,
+   "childMode": true,
+   "lastActive": "2026-12-11 13:10",
+   "screenMinutes": 180
+  },
+  {
+   "id": "PR-004",
+   "childId": "AN-003",
+   "name": "HP Ayah (dipakai Billy)",
+   "kind": "HP",
+   "shared": true,
+   "childMode": false,
+   "lastActive": "2026-12-11 16:05",
+   "screenMinutes": 140
+  }
+ ],
+ "categories": [
+  {
+   "name": "Konten eksplisit/seksual",
+   "urgency": "Urgen",
+   "forwardToSapa": true
+  },
+  {
+   "name": "Grooming / pesan dari orang asing meminta foto",
+   "urgency": "Urgen",
+   "forwardToSapa": true
+  },
+  {
+   "name": "Ajakan judi online",
+   "urgency": "Urgen",
+   "forwardToSapa": true
+  },
+  {
+   "name": "Perundungan online",
+   "urgency": "Waspada",
+   "forwardToSapa": false
+  },
+  {
+   "name": "Pesan dari nomor asing",
+   "urgency": "Waspada",
+   "forwardToSapa": false
+  },
+  {
+   "name": "Penipuan / phishing",
+   "urgency": "Waspada",
+   "forwardToSapa": false
+  },
+  {
+   "name": "Konten kekerasan",
+   "urgency": "Waspada",
+   "forwardToSapa": false
+  },
+  {
+   "name": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "forwardToSapa": false
+  }
+ ],
+ "reports": [
+  {
+   "id": "LP-0001",
+   "time": "2026-12-11 00:14",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Penipuan / phishing",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0002",
+   "time": "2026-12-11 00:17",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0003",
+   "time": "2026-12-11 00:23",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Deteksi otomatis",
+   "platform": "Platform B",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Selesai",
+   "evidence": true
+  },
+  {
+   "id": "LP-0004",
+   "time": "2026-12-11 00:25",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "SAPA 129",
+   "platform": "Platform B",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0005",
+   "time": "2026-12-11 00:37",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0006",
+   "time": "2026-12-11 00:50",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0007",
+   "time": "2026-12-11 00:51",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "SAPA 129",
+   "platform": "Platform C",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0008",
+   "time": "2026-12-11 01:04",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0009",
+   "time": "2026-12-11 01:05",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Grooming / pesan dari orang asing meminta foto",
+   "urgency": "Urgen",
+   "status": "Selesai",
+   "evidence": true
+  },
+  {
+   "id": "LP-0010",
+   "time": "2026-12-11 01:06",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Ajakan judi online",
+   "urgency": "Urgen",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0011",
+   "time": "2026-12-11 01:26",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Grooming / pesan dari orang asing meminta foto",
+   "urgency": "Urgen",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0012",
+   "time": "2026-12-11 01:34",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0013",
+   "time": "2026-12-11 01:51",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0014",
+   "time": "2026-12-11 02:02",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0015",
+   "time": "2026-12-11 02:02",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0016",
+   "time": "2026-12-11 02:03",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Deteksi otomatis",
+   "platform": "Platform B",
+   "category": "Grooming / pesan dari orang asing meminta foto",
+   "urgency": "Urgen",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0017",
+   "time": "2026-12-11 02:04",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Konten eksplisit/seksual",
+   "urgency": "Urgen",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0018",
+   "time": "2026-12-11 02:16",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Pesan dari nomor asing",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0019",
+   "time": "2026-12-11 02:30",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Konten eksplisit/seksual",
+   "urgency": "Urgen",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0020",
+   "time": "2026-12-11 02:34",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "SAPA 129",
+   "platform": "Platform B",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0021",
+   "time": "2026-12-11 02:38",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "SAPA 129",
+   "platform": "Platform B",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0022",
+   "time": "2026-12-11 02:45",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0023",
+   "time": "2026-12-11 02:51",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Pesan dari nomor asing",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0024",
+   "time": "2026-12-11 03:15",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0025",
+   "time": "2026-12-11 03:23",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0026",
+   "time": "2026-12-11 03:24",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0027",
+   "time": "2026-12-11 03:38",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Selesai",
+   "evidence": false
+  },
+  {
+   "id": "LP-0028",
+   "time": "2026-12-11 03:42",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Konten eksplisit/seksual",
+   "urgency": "Urgen",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0029",
+   "time": "2026-12-11 03:45",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Grooming / pesan dari orang asing meminta foto",
+   "urgency": "Urgen",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0030",
+   "time": "2026-12-11 04:04",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "SAPA 129",
+   "platform": "Platform B",
+   "category": "Penipuan / phishing",
+   "urgency": "Waspada",
+   "status": "Selesai",
+   "evidence": false
+  },
+  {
+   "id": "LP-0031",
+   "time": "2026-12-11 04:06",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Pesan dari nomor asing",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0032",
+   "time": "2026-12-11 04:13",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Penipuan / phishing",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0033",
+   "time": "2026-12-11 04:17",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0034",
+   "time": "2026-12-11 04:29",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0035",
+   "time": "2026-12-11 04:30",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0036",
+   "time": "2026-12-11 04:31",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0037",
+   "time": "2026-12-11 04:37",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Konten eksplisit/seksual",
+   "urgency": "Urgen",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0038",
+   "time": "2026-12-11 04:48",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Pesan dari nomor asing",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0039",
+   "time": "2026-12-11 04:50",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "SAPA 129",
+   "platform": "Platform B",
+   "category": "Grooming / pesan dari orang asing meminta foto",
+   "urgency": "Urgen",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0040",
+   "time": "2026-12-11 05:09",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Deteksi otomatis",
+   "platform": "Platform C",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0041",
+   "time": "2026-12-11 05:19",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Penipuan / phishing",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0042",
+   "time": "2026-12-11 05:23",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0043",
+   "time": "2026-12-11 05:33",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0044",
+   "time": "2026-12-11 05:43",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "SAPA 129",
+   "platform": "Platform B",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0045",
+   "time": "2026-12-11 05:57",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0046",
+   "time": "2026-12-11 06:21",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0047",
+   "time": "2026-12-11 06:36",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Konten eksplisit/seksual",
+   "urgency": "Urgen",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0048",
+   "time": "2026-12-11 06:45",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Aplikasi",
+   "platform": "Platform C",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Selesai",
+   "evidence": false
+  },
+  {
+   "id": "LP-0049",
+   "time": "2026-12-11 06:53",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0050",
+   "time": "2026-12-11 07:00",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Selesai",
+   "evidence": false
+  },
+  {
+   "id": "LP-0051",
+   "time": "2026-12-11 07:01",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Selesai",
+   "evidence": true
+  },
+  {
+   "id": "LP-0052",
+   "time": "2026-12-11 07:07",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Aplikasi",
+   "platform": "Platform C",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0053",
+   "time": "2026-12-11 07:10",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "SAPA 129",
+   "platform": "Platform C",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0054",
+   "time": "2026-12-11 07:14",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Selesai",
+   "evidence": false
+  },
+  {
+   "id": "LP-0055",
+   "time": "2026-12-11 07:47",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform C",
+   "category": "Pesan dari nomor asing",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0056",
+   "time": "2026-12-11 07:50",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Deteksi otomatis",
+   "platform": "Platform B",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0057",
+   "time": "2026-12-11 07:57",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Deteksi otomatis",
+   "platform": "Platform B",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0058",
+   "time": "2026-12-11 07:58",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Pesan dari nomor asing",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0059",
+   "time": "2026-12-11 08:01",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0060",
+   "time": "2026-12-11 08:13",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Konten eksplisit/seksual",
+   "urgency": "Urgen",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0061",
+   "time": "2026-12-11 08:16",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Pesan dari nomor asing",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0062",
+   "time": "2026-12-11 08:30",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0063",
+   "time": "2026-12-11 08:30",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0064",
+   "time": "2026-12-11 08:43",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0065",
+   "time": "2026-12-11 08:57",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Selesai",
+   "evidence": false
+  },
+  {
+   "id": "LP-0066",
+   "time": "2026-12-11 09:09",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Penipuan / phishing",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0067",
+   "time": "2026-12-11 09:17",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Penipuan / phishing",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0068",
+   "time": "2026-12-11 09:20",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Penipuan / phishing",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0069",
+   "time": "2026-12-11 09:21",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0070",
+   "time": "2026-12-11 09:29",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0071",
+   "time": "2026-12-11 09:43",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform C",
+   "category": "Penipuan / phishing",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0072",
+   "time": "2026-12-11 09:59",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Deteksi otomatis",
+   "platform": "Platform B",
+   "category": "Pesan dari nomor asing",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0073",
+   "time": "2026-12-11 10:43",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Deteksi otomatis",
+   "platform": "Platform B",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0074",
+   "time": "2026-12-11 10:49",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform C",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0075",
+   "time": "2026-12-11 10:51",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0076",
+   "time": "2026-12-11 11:11",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0077",
+   "time": "2026-12-11 11:18",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Pesan dari nomor asing",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0078",
+   "time": "2026-12-11 11:23",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Penipuan / phishing",
+   "urgency": "Waspada",
+   "status": "Selesai",
+   "evidence": false
+  },
+  {
+   "id": "LP-0079",
+   "time": "2026-12-11 11:28",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Deteksi otomatis",
+   "platform": "Platform C",
+   "category": "Pesan dari nomor asing",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0080",
+   "time": "2026-12-11 11:52",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "SAPA 129",
+   "platform": "Platform B",
+   "category": "Penipuan / phishing",
+   "urgency": "Waspada",
+   "status": "Selesai",
+   "evidence": false
+  },
+  {
+   "id": "LP-0081",
+   "time": "2026-12-11 12:00",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Pesan dari nomor asing",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0082",
+   "time": "2026-12-11 12:00",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "SAPA 129",
+   "platform": "Platform C",
+   "category": "Penipuan / phishing",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0083",
+   "time": "2026-12-11 12:06",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0084",
+   "time": "2026-12-11 12:22",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Konten eksplisit/seksual",
+   "urgency": "Urgen",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0085",
+   "time": "2026-12-11 12:37",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0086",
+   "time": "2026-12-11 12:41",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Pesan dari nomor asing",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0087",
+   "time": "2026-12-11 12:43",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Deteksi otomatis",
+   "platform": "Platform B",
+   "category": "Ajakan judi online",
+   "urgency": "Urgen",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0088",
+   "time": "2026-12-11 12:45",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0089",
+   "time": "2026-12-11 12:47",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0090",
+   "time": "2026-12-11 12:50",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Ajakan judi online",
+   "urgency": "Urgen",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0091",
+   "time": "2026-12-11 12:53",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Penipuan / phishing",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0092",
+   "time": "2026-12-11 12:58",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0093",
+   "time": "2026-12-11 13:02",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Penipuan / phishing",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0094",
+   "time": "2026-12-11 13:04",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "SAPA 129",
+   "platform": "Platform B",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0095",
+   "time": "2026-12-11 13:05",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "SAPA 129",
+   "platform": "Platform B",
+   "category": "Penipuan / phishing",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0096",
+   "time": "2026-12-11 13:10",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0097",
+   "time": "2026-12-11 13:15",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0098",
+   "time": "2026-12-11 13:15",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Selesai",
+   "evidence": true
+  },
+  {
+   "id": "LP-0099",
+   "time": "2026-12-11 13:28",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Penipuan / phishing",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0100",
+   "time": "2026-12-11 13:29",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Pesan dari nomor asing",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0101",
+   "time": "2026-12-11 13:38",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0102",
+   "time": "2026-12-11 13:48",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0103",
+   "time": "2026-12-11 13:48",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0104",
+   "time": "2026-12-11 13:51",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Ajakan judi online",
+   "urgency": "Urgen",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0105",
+   "time": "2026-12-11 13:56",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Ajakan judi online",
+   "urgency": "Urgen",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0106",
+   "time": "2026-12-11 13:59",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Selesai",
+   "evidence": false
+  },
+  {
+   "id": "LP-0107",
+   "time": "2026-12-11 14:01",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Aplikasi",
+   "platform": "Platform C",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0108",
+   "time": "2026-12-11 14:14",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0109",
+   "time": "2026-12-11 14:14",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform C",
+   "category": "Penipuan / phishing",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  },
+  {
+   "id": "LP-0110",
+   "time": "2026-12-11 14:25",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0111",
+   "time": "2026-12-11 14:40",
+   "childId": "AN-001",
+   "deviceId": "PR-001",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Pesan dari nomor asing",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0112",
+   "time": "2026-12-11 15:03",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Deteksi otomatis",
+   "platform": "Platform B",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0113",
+   "time": "2026-12-11 15:04",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Penipuan / phishing",
+   "urgency": "Waspada",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0114",
+   "time": "2026-12-11 15:04",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Konten kekerasan",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0115",
+   "time": "2026-12-11 15:12",
+   "childId": "AN-001",
+   "deviceId": "PR-001",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Konten eksplisit/seksual",
+   "urgency": "Urgen",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0116",
+   "time": "2026-12-11 15:18",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Grooming / pesan dari orang asing meminta foto",
+   "urgency": "Urgen",
+   "status": "Dilaporkan",
+   "evidence": false
+  },
+  {
+   "id": "LP-0117",
+   "time": "2026-12-11 15:18",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Perundungan online",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0118",
+   "time": "2026-12-11 15:21",
+   "childId": "AN-003",
+   "deviceId": "PR-004",
+   "source": "Deteksi otomatis",
+   "platform": "Platform A",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Dilaporkan",
+   "evidence": true
+  },
+  {
+   "id": "LP-0119",
+   "time": "2026-12-11 15:32",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Aplikasi",
+   "platform": "Platform A",
+   "category": "Pesan dari nomor asing",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0120",
+   "time": "2026-12-11 15:52",
+   "childId": "AN-002",
+   "deviceId": "PR-003",
+   "source": "Aplikasi",
+   "platform": "Platform B",
+   "category": "Konten tidak sesuai usia lainnya",
+   "urgency": "Rendah",
+   "status": "Ditinjau platform",
+   "evidence": true
+  },
+  {
+   "id": "LP-0121",
+   "time": "2026-12-11 15:57",
+   "childId": "AN-001",
+   "deviceId": "PR-002",
+   "source": "SAPA 129",
+   "platform": "Platform A",
+   "category": "Pesan dari nomor asing",
+   "urgency": "Waspada",
+   "status": "Ditinjau platform",
+   "evidence": false
+  }
+ ],
+ "platforms": [
+  {
+   "name": "Platform A",
+   "compliance": 0.34,
+   "complianceReportSubmitted": false
+  },
+  {
+   "name": "Platform B",
+   "compliance": 0.6,
+   "complianceReportSubmitted": true
+  },
+  {
+   "name": "Platform C",
+   "compliance": 0.9,
+   "complianceReportSubmitted": true
+  }
+ ],
+ "zones": [
+  {
+   "province": "Aceh",
+   "zone": 3,
+   "zoneName": "Akses Digital Menengah",
+   "priority": "T + M · verifikasi & saluran lapor",
+   "internet": 70.03,
+   "gap": 1.82,
+   "youthShare": 25.05
+  },
+  {
+   "province": "Sumatera Utara",
+   "zone": 2,
+   "zoneName": "Akses Tinggi, Gawai Bersama",
+   "priority": "A · Amankan Gawai (Mode Anak)",
+   "internet": 79.6,
+   "gap": 9.2,
+   "youthShare": 27.25
+  },
+  {
+   "province": "Sumatera Barat",
+   "zone": 2,
+   "zoneName": "Akses Tinggi, Gawai Bersama",
+   "priority": "A · Amankan Gawai (Mode Anak)",
+   "internet": 80.47,
+   "gap": 10.14,
+   "youthShare": 28.44
+  },
+  {
+   "province": "Riau",
+   "zone": 2,
+   "zoneName": "Akses Tinggi, Gawai Bersama",
+   "priority": "A · Amankan Gawai (Mode Anak)",
+   "internet": 80.99,
+   "gap": 4.82,
+   "youthShare": 27.03
+  },
+  {
+   "province": "Jambi",
+   "zone": 2,
+   "zoneName": "Akses Tinggi, Gawai Bersama",
+   "priority": "A · Amankan Gawai (Mode Anak)",
+   "internet": 76.27,
+   "gap": 5.24,
+   "youthShare": 26.08
+  },
+  {
+   "province": "Sumatera Selatan",
+   "zone": 2,
+   "zoneName": "Akses Tinggi, Gawai Bersama",
+   "priority": "A · Amankan Gawai (Mode Anak)",
+   "internet": 75.74,
+   "gap": 6.24,
+   "youthShare": 27.06
+  },
+  {
+   "province": "Bengkulu",
+   "zone": 2,
+   "zoneName": "Akses Tinggi, Gawai Bersama",
+   "priority": "A · Amankan Gawai (Mode Anak)",
+   "internet": 77.75,
+   "gap": 6.65,
+   "youthShare": 25.7
+  },
+  {
+   "province": "Lampung",
+   "zone": 2,
+   "zoneName": "Akses Tinggi, Gawai Bersama",
+   "priority": "A · Amankan Gawai (Mode Anak)",
+   "internet": 79.42,
+   "gap": 11.92,
+   "youthShare": 26.56
+  },
+  {
+   "province": "Kepulauan Bangka Belitung",
+   "zone": 2,
+   "zoneName": "Akses Tinggi, Gawai Bersama",
+   "priority": "A · Amankan Gawai (Mode Anak)",
+   "internet": 81.5,
+   "gap": 7.23,
+   "youthShare": 26.95
+  },
+  {
+   "province": "Kepulauan Riau",
+   "zone": 1,
+   "zoneName": "Akses Digital Tinggi",
+   "priority": "N · Nyatakan Tindakan (filter konten)",
+   "internet": 91.32,
+   "gap": 9.14,
+   "youthShare": 23.9
+  },
+  {
+   "province": "DKI Jakarta",
+   "zone": 1,
+   "zoneName": "Akses Digital Tinggi",
+   "priority": "N · Nyatakan Tindakan (filter konten)",
+   "internet": 90.27,
+   "gap": 5.8,
+   "youthShare": 20.06
+  },
+  {
+   "province": "Jawa Barat",
+   "zone": 1,
+   "zoneName": "Akses Digital Tinggi",
+   "priority": "N · Nyatakan Tindakan (filter konten)",
+   "internet": 81.19,
+   "gap": 8.63,
+   "youthShare": 24.75
+  },
+  {
+   "province": "Jawa Tengah",
+   "zone": 2,
+   "zoneName": "Akses Tinggi, Gawai Bersama",
+   "priority": "A · Amankan Gawai (Mode Anak)",
+   "internet": 77.22,
+   "gap": 9.5,
+   "youthShare": 25.4
+  },
+  {
+   "province": "Daerah Istimewa Yogyakarta",
+   "zone": 1,
+   "zoneName": "Akses Digital Tinggi",
+   "priority": "N · Nyatakan Tindakan (filter konten)",
+   "internet": 81.89,
+   "gap": 9.03,
+   "youthShare": 21.51
+  },
+  {
+   "province": "Jawa Timur",
+   "zone": 1,
+   "zoneName": "Akses Digital Tinggi",
+   "priority": "N · Nyatakan Tindakan (filter konten)",
+   "internet": 74.09,
+   "gap": 5.82,
+   "youthShare": 22.85
+  },
+  {
+   "province": "Banten",
+   "zone": 1,
+   "zoneName": "Akses Digital Tinggi",
+   "priority": "N · Nyatakan Tindakan (filter konten)",
+   "internet": 80.83,
+   "gap": 7.24,
+   "youthShare": 24.77
+  },
+  {
+   "province": "Bali",
+   "zone": 1,
+   "zoneName": "Akses Digital Tinggi",
+   "priority": "N · Nyatakan Tindakan (filter konten)",
+   "internet": 80.88,
+   "gap": 3.43,
+   "youthShare": 22.19
+  },
+  {
+   "province": "Nusa Tenggara Barat",
+   "zone": 2,
+   "zoneName": "Akses Tinggi, Gawai Bersama",
+   "priority": "A · Amankan Gawai (Mode Anak)",
+   "internet": 73.59,
+   "gap": 7.15,
+   "youthShare": 30.41
+  },
+  {
+   "province": "Nusa Tenggara Timur",
+   "zone": 2,
+   "zoneName": "Akses Tinggi, Gawai Bersama",
+   "priority": "A · Amankan Gawai (Mode Anak)",
+   "internet": 62.91,
+   "gap": 6.94,
+   "youthShare": 27.92
+  },
+  {
+   "province": "Kalimantan Barat",
+   "zone": 2,
+   "zoneName": "Akses Tinggi, Gawai Bersama",
+   "priority": "A · Amankan Gawai (Mode Anak)",
+   "internet": 75.88,
+   "gap": 6.94,
+   "youthShare": 25.44
+  },
+  {
+   "province": "Kalimantan Tengah",
+   "zone": 1,
+   "zoneName": "Akses Digital Tinggi",
+   "priority": "N · Nyatakan Tindakan (filter konten)",
+   "internet": 80.6,
+   "gap": 3.1,
+   "youthShare": 24.17
+  },
+  {
+   "province": "Kalimantan Selatan",
+   "zone": 2,
+   "zoneName": "Akses Tinggi, Gawai Bersama",
+   "priority": "A · Amankan Gawai (Mode Anak)",
+   "internet": 79.05,
+   "gap": 6.36,
+   "youthShare": 27.2
+  },
+  {
+   "province": "Kalimantan Timur",
+   "zone": 1,
+   "zoneName": "Akses Digital Tinggi",
+   "priority": "N · Nyatakan Tindakan (filter konten)",
+   "internet": 85.83,
+   "gap": 1.79,
+   "youthShare": 23.35
+  },
+  {
+   "province": "Kalimantan Utara",
+   "zone": 1,
+   "zoneName": "Akses Digital Tinggi",
+   "priority": "N · Nyatakan Tindakan (filter konten)",
+   "internet": 81.58,
+   "gap": 2.13,
+   "youthShare": 24.4
+  },
+  {
+   "province": "Sulawesi Utara",
+   "zone": 3,
+   "zoneName": "Akses Digital Menengah",
+   "priority": "T + M · verifikasi & saluran lapor",
+   "internet": 74.12,
+   "gap": 0.62,
+   "youthShare": 23.65
+  },
+  {
+   "province": "Sulawesi Tengah",
+   "zone": 2,
+   "zoneName": "Akses Tinggi, Gawai Bersama",
+   "priority": "A · Amankan Gawai (Mode Anak)",
+   "internet": 70.5,
+   "gap": 3.13,
+   "youthShare": 26.49
+  },
+  {
+   "province": "Sulawesi Selatan",
+   "zone": 2,
+   "zoneName": "Akses Tinggi, Gawai Bersama",
+   "priority": "A · Amankan Gawai (Mode Anak)",
+   "internet": 77.17,
+   "gap": 4.22,
+   "youthShare": 25.94
+  },
+  {
+   "province": "Sulawesi Tenggara",
+   "zone": 2,
+   "zoneName": "Akses Tinggi, Gawai Bersama",
+   "priority": "A · Amankan Gawai (Mode Anak)",
+   "internet": 76.87,
+   "gap": 2.44,
+   "youthShare": 28.15
+  },
+  {
+   "province": "Gorontalo",
+   "zone": 2,
+   "zoneName": "Akses Tinggi, Gawai Bersama",
+   "priority": "A · Amankan Gawai (Mode Anak)",
+   "internet": 72.93,
+   "gap": 3.15,
+   "youthShare": 28.04
+  },
+  {
+   "province": "Sulawesi Barat",
+   "zone": 2,
+   "zoneName": "Akses Tinggi, Gawai Bersama",
+   "priority": "A · Amankan Gawai (Mode Anak)",
+   "internet": 73.61,
+   "gap": 7.31,
+   "youthShare": 28.78
+  },
+  {
+   "province": "Maluku",
+   "zone": 3,
+   "zoneName": "Akses Digital Menengah",
+   "priority": "T + M · verifikasi & saluran lapor",
+   "internet": 69.74,
+   "gap": 1.1,
+   "youthShare": 25.1
+  },
+  {
+   "province": "Maluku Utara",
+   "zone": 3,
+   "zoneName": "Akses Digital Menengah",
+   "priority": "T + M · verifikasi & saluran lapor",
+   "internet": 64.97,
+   "gap": -2.82,
+   "youthShare": 24.36
+  },
+  {
+   "province": "Papua Barat",
+   "zone": 3,
+   "zoneName": "Akses Digital Menengah",
+   "priority": "T + M · verifikasi & saluran lapor",
+   "internet": 70.17,
+   "gap": 0.14,
+   "youthShare": 25.1
+  },
+  {
+   "province": "Papua Barat Daya",
+   "zone": 3,
+   "zoneName": "Akses Digital Menengah",
+   "priority": "T + M · verifikasi & saluran lapor",
+   "internet": 70.36,
+   "gap": 1.28,
+   "youthShare": 23.06
+  },
+  {
+   "province": "Papua",
+   "zone": 3,
+   "zoneName": "Akses Digital Menengah",
+   "priority": "T + M · verifikasi & saluran lapor",
+   "internet": 64.64,
+   "gap": -3.92,
+   "youthShare": 20.21
+  },
+  {
+   "province": "Papua Selatan",
+   "zone": 3,
+   "zoneName": "Akses Digital Menengah",
+   "priority": "T + M · verifikasi & saluran lapor",
+   "internet": 50.02,
+   "gap": -0.65,
+   "youthShare": 21.74
+  },
+  {
+   "province": "Papua Tengah",
+   "zone": 4,
+   "zoneName": "Akses Digital Terbatas",
+   "priority": "M · lapor via telepon/SMS SAPA 129",
+   "internet": 32.64,
+   "gap": -4.71,
+   "youthShare": 21.8
+  },
+  {
+   "province": "Papua Pegunungan",
+   "zone": 4,
+   "zoneName": "Akses Digital Terbatas",
+   "priority": "M · lapor via telepon/SMS SAPA 129",
+   "internet": 15.4,
+   "gap": -7.09,
+   "youthShare": 13.82
+  }
+ ],
+ "stats": [
+  {
+   "figure": "24,97%",
+   "meaning": "Porsi pengguna internet berusia 5–18 th",
+   "source": "BPS Susenas 2025"
+  },
+  {
+   "figure": "12,53%",
+   "meaning": "Porsi pengguna internet berusia 5–12 th",
+   "source": "BPS Susenas 2025"
+  },
+  {
+   "figure": "49,59% → 73,90%",
+   "meaning": "Anak 5–17 th pernah akses internet, 2020→2024",
+   "source": "KemenPPPA, Profil Anak Indonesia"
+  },
+  {
+   "figure": "50,3%",
+   "meaning": "Anak terpapar konten seksual di media sosial",
+   "source": "sesuai slide 3"
+  },
+  {
+   "figure": "103.100",
+   "meaning": "Anak <17 th aktif judi online",
+   "source": "PPATK 2025"
+  },
+  {
+   "figure": "45%",
+   "meaning": "Anak mengalami perundungan online",
+   "source": "UNICEF / U-Report"
+  },
+  {
+   "figure": "42%",
+   "meaning": "Anak merasa tidak nyaman di ruang digital",
+   "source": "sesuai slide 3"
+  },
+  {
+   "figure": "Rp10,9 miliar",
+   "meaning": "Setoran anak di bawah umur ke judi online 2024",
+   "source": "PPATK / detikNews 2024"
+  },
+  {
+   "figure": "±4,9 juta",
+   "meaning": "Akun anak dinonaktifkan sejak 28 Maret 2026",
+   "source": "Kemkomdigi/InfoPublik 2026"
+  },
+  {
+   "figure": "3 dari 5",
+   "meaning": "Anak memalsukan usia untuk masuk media sosial",
+   "source": "sesuai slide 4"
+  },
+  {
+   "figure": "6 dari 8",
+   "meaning": "Platform prioritas belum menyerahkan laporan kepatuhan",
+   "source": "Bisnis.com / Antara 2026"
+  },
+  {
+   "figure": "ρ = 0,49 (p = 0,002)",
+   "meaning": "Spearman porsi pengguna anak vs selisih internet−HP",
+   "source": "Analisis tim"
+  },
+  {
+   "figure": "I = 0,66 (p < 0,001)",
+   "meaning": "Moran's I selisih internet−HP, kNN k=4",
+   "source": "Analisis tim"
+  },
+  {
+   "figure": "SAPA 129 / 08111-129-129",
+   "meaning": "Hotline resmi KemenPPPA",
+   "source": "KemenPPPA"
+  }
+ ]
+}
